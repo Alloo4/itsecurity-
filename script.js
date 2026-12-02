@@ -7,7 +7,19 @@ function track(name,params){if(window.gtag)window.gtag('event',name,params);}
 // Remember the first page of this visit and where the visitor came from, so a lead can be traced to its article or search
 let LANDING={page:location.pathname,from:document.referrer?new URL(document.referrer).hostname:'direct'};
 try{const saved=sessionStorage.getItem('itsn_landing');if(saved)LANDING=JSON.parse(saved);else sessionStorage.setItem('itsn_landing',JSON.stringify(LANDING));}catch(e){}
-document.querySelectorAll('a.btn').forEach(a=>a.addEventListener('click',()=>track('cta_click',{cta_label:a.textContent.trim(),cta_target:a.getAttribute('href')})));
+// Button clicks. Most buttons open another page, and the browser used to leave before the click reached
+// Analytics, so cta_click was lost. For same-tab links on this site: send the click first, then open the page
+// (at most 0.7 s later, even if Analytics is blocked or slow).
+document.querySelectorAll('a.btn').forEach(a=>a.addEventListener('click',e=>{
+  const params={cta_label:a.textContent.trim(),cta_target:a.getAttribute('href')};
+  const href=a.getAttribute('href')||'';
+  const sameTab=/^\/(?!\/)/.test(href)&&!a.target&&e.button===0&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&!e.defaultPrevented;
+  if(!sameTab||!window.gtag||window['ga-disable-G-4NRDP2X7Q0']){track('cta_click',params);return;}
+  e.preventDefault();
+  let gone=false;const go=()=>{if(gone)return;gone=true;location.href=a.href;};
+  window.gtag('event','cta_click',Object.assign(params,{transport_type:'beacon',event_callback:go,event_timeout:700}));
+  setTimeout(go,700);
+}));
 // Phone and email links anywhere on the page (header, footer, contact page)
 document.addEventListener('click',e=>{
   const a=e.target.closest&&e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;

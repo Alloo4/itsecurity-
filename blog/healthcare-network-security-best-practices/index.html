@@ -28,7 +28,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional"></noscript>
-<link rel="stylesheet" href="../../styles.css?v=20261125b">
+<link rel="stylesheet" href="../../styles.css?v=20261202">
 <link rel="icon" type="image/svg+xml" href="../../assets/logos/svg/itsn-icon-teal.svg">
 <link rel="apple-touch-icon" href="../../assets/logos/png/itsn-icon-square-teal-bg.png">
 <script type="application/ld+json">
@@ -140,6 +140,20 @@ gtag('config','G-4NRDP2X7Q0');
 
       <p><strong>Quick answer:</strong> Map every system first, split the network into isolation zones by care impact, put medical devices on their own allow-listed segments, narrow vendor remote access, protect the management plane, monitor traffic between zones, and rehearse isolating a zone before you need to. Done together, these steps let you contain an incident to one zone instead of shutting down the hospital.</p>
 
+      <div class="convert article-cta staff-box">
+        <h3>What clinical staff can do</h3>
+        <p class="muted">You don't need to work in IT to help keep the network safe. Five habits for every shift:</p>
+        <ul>
+          <li>Approve a sign-in prompt only when you started the sign-in yourself.</li>
+          <li>Lock your screen every time you step away.</li>
+          <li>Use only approved Wi-Fi, and the VPN on guest or public networks.</li>
+          <li>Never plug phones, USB drives or chargers into workstations or medical devices.</li>
+          <li>Report odd emails, or anything that seems off, to IT right away.</li>
+        </ul>
+        <p class="muted"><a href="#staff-tips">See all eight staff tips</a></p>
+        <p><strong>Share this with your IT lead:</strong> <a href="/contact/">free network security assessment</a></p>
+      </div>
+
       <h2>The Problem: A Security Incident Is Now a Care-Continuity Incident</h2>
       <p>The pressure on healthcare networks hasn't eased this year.</p>
       <ul>
@@ -180,6 +194,16 @@ gtag('config','G-4NRDP2X7Q0');
       <h2>Seven Healthcare Network Security Best Practices</h2>
       <ol>
         <li><strong>Build the map before you build the walls.</strong> Start with a technology asset inventory and a data-flow map: which systems store or process ePHI, and what each one needs to communicate with. On clinical networks, use passive discovery so you don't disrupt devices. Validate what you find with clinical engineering and biomedical teams, because they know which devices are actually in use.</li>
+      </ol>
+
+      <div class="convert article-cta">
+        <h3>Free network security assessment</h3>
+        <p class="muted">Don't have a current map of your network? A free, no-obligation assessment shows what's connected, where patient data and medical devices are exposed, and which gaps to close first.</p>
+        <a class="btn btn--primary" href="/contact/">Get My Free Assessment</a>
+        <p class="cta-learn"><a href="/security/">Learn more about our healthcare security services →</a></p>
+      </div>
+
+      <ol start="2">
         <li><strong>Define isolation zones by care impact, not by org chart.</strong> A practical starting set of zones is: internet-facing and guest; corporate and back office; EHR and clinical applications; medical devices, grouped by type and criticality; imaging; vendor access; and the management network. For each zone, answer three questions. Can it be cut off on its own? What stops working when it is? Who has authority to do it at 2 a.m.?</li>
         <li><strong>Put medical devices in their own segments with allow-listed traffic.</strong> Devices should talk only to the servers they need. Block internet access unless the vendor documents a requirement for it. Ask manufacturers for their <a href="https://webstore.ansi.org/standards/nema/ansinemahn2019" target="_blank" rel="noopener">Manufacturer Disclosure Statement for Medical Device Security (MDS2)</a> form, which describes a device's security capabilities and network needs.</li>
         <li><strong>Narrow vendor access.</strong> Inventory every remote connection. Replace always-on VPN tunnels with brokered access that requires MFA, is time-limited and is logged, and limit each vendor to the segment it supports. A vendor's SOC 2 report helps you judge its controls. It doesn't replace limiting what the vendor can reach (see <a href="/blog/soc-2-vs-hipaa-compliance/">SOC 2 vs HIPAA Compliance</a>).</li>
@@ -189,7 +213,7 @@ gtag('config','G-4NRDP2X7Q0');
       </ol>
       <div class="article-callout"><strong>Phase the work.</strong> Start with the highest-risk boundaries, which are usually guest and internet, vendor access, and medical devices. Run new rules in monitor-only mode before enforcing them, and schedule changes in clinically approved maintenance windows.</div>
 
-      <h2>Network security tips for healthcare staff</h2>
+      <h2 id="staff-tips">Network security tips for healthcare staff</h2>
       <p>Most incidents start with a person, not a firewall. Share these eight habits with clinical, front-desk and remote staff:</p>
       <ol>
         <li><strong>Use multi-factor authentication</strong> on email, the EHR and remote access, and never approve a sign-in prompt you didn't start.</li>
@@ -330,6 +354,6 @@ gtag('config','G-4NRDP2X7Q0');
   </div>
 </footer>
 
-<script src="../../script.js?v=20261125b"></script>
+<script src="../../script.js?v=20261202"></script>
 </body>
 </html>
