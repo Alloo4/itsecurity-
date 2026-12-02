@@ -529,3 +529,43 @@ img{max-width:100%}
 .article-cta ul{margin:6px 0 14px}
 .article-cta .cta-learn{margin:14px 0 0;font-size:15px}
 .staff-box{border-left:3px solid var(--green-soft)}
+
+/* ---------- Header menu: Services dropdown ----------
+   Desktop: opens on hover or click. Phone/tablet (menu button): opens as a section inside the menu.
+   To add a service, add a link inside .nav-dd-panel on every page (see README). */
+.nav-dd{position:relative}
+.nav-dd-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;
+  font:inherit;font-size:14.5px;font-weight:500;color:var(--muted);transition:color .2s;position:relative;white-space:nowrap}
+.nav-dd-btn svg{width:15px;height:15px;transition:transform .2s}
+.nav-dd-btn:hover,.nav-dd-btn.active,.nav-dd.open .nav-dd-btn{color:var(--text)}
+.nav-dd-btn::after{content:"";position:absolute;left:0;right:0;bottom:-26px;height:2px;background:var(--green);
+  transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav-dd-btn.active::after{transform:scaleX(1)}
+.nav-dd.open .nav-dd-btn svg{transform:rotate(180deg)}
+.nav-dd-panel{display:none;position:absolute;top:calc(100% + 26px);left:-18px;width:340px;padding:10px;
+  background:var(--bg-2);border:1px solid var(--line-strong);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:60}
+.nav-dd-panel::before{content:"";position:absolute;left:0;right:0;top:-28px;height:28px} /* keeps hover open across the gap */
+.nav-dd.open .nav-dd-panel{display:block}
+@media(min-width:1141px) and (hover:hover){.nav-dd:hover .nav-dd-panel{display:block}.nav-dd:hover .nav-dd-btn svg{transform:rotate(180deg)}}
+.nav .nav-dd-panel a::after{display:none}
+.nav .nav-dd-panel a{display:block;white-space:normal;border-radius:10px;transition:background .15s,color .15s}
+.nav .nav-dd-item{padding:11px 14px}
+.nav .nav-dd-item strong{display:block;color:var(--text);font-weight:600;font-size:15px}
+.nav .nav-dd-item span{display:block;color:var(--muted);font-size:13px;line-height:1.4;margin-top:2px}
+.nav .nav-dd-sub{padding:7px 14px 7px 30px;font-size:13.5px;color:var(--muted);position:relative}
+.nav .nav-dd-sub::before{content:"";position:absolute;left:16px;top:50%;width:6px;height:1px;background:var(--line-strong)}
+.nav .nav-dd-panel a:hover,.nav .nav-dd-panel a:focus-visible{background:var(--surface);color:var(--text)}
+.nav .nav-dd-panel a.active{background:var(--surface)}
+.nav .nav-dd-panel a.active strong,.nav .nav-dd-sub.active{color:var(--green-soft)}
+@media(max-width:1140px){
+  .nav.open .nav-dd{border-bottom:1px solid var(--line)}
+  .nav.open .nav-dd-btn{width:100%;justify-content:space-between;padding:14px 4px;font-size:16px}
+  .nav.open .nav-dd-btn::after{display:none}
+  .nav.open .nav-dd-panel{position:static;width:auto;padding:0 0 10px;background:none;border:0;box-shadow:none}
+  .nav.open .nav-dd-panel::before{display:none}
+  .nav.open .nav-dd-panel a{border-bottom:0;font-size:15px}
+  .nav.open .nav-dd-item{padding:10px 12px}
+  .nav.open .nav-dd-sub{padding:7px 12px 7px 28px}
+}
+.nav a.nav-cta{color:#fff} /* the menu's grey link colour was overriding the button's white text */
+@media(max-width:400px){.btn{white-space:normal;text-align:center;max-width:100%}} /* long button labels wrap on small phones */

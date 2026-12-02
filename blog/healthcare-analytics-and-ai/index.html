@@ -30,7 +30,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional"></noscript>
-<link rel="stylesheet" href="../../styles.css?v=20261202">
+<link rel="stylesheet" href="../../styles.css?v=20261203">
 <link rel="icon" type="image/svg+xml" href="../../assets/logos/svg/itsn-icon-teal.svg">
 <link rel="apple-touch-icon" href="../../assets/logos/png/itsn-icon-square-teal-bg.png">
 <script type="application/ld+json">
@@ -147,11 +147,18 @@ gtag('config','G-4NRDP2X7Q0');
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
+      <div class="nav-dd">
+        <button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="servicesMenu">Services<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-dd-panel" id="servicesMenu">
+          <a class="nav-dd-item" href="/staff-augmentation/"><strong>Staff Augmentation</strong><span>Vetted IT, cloud and security specialists on your team</span></a>
+          <a class="nav-dd-item" href="/security/"><strong>Security</strong><span>Cybersecurity and HIPAA compliance for regulated environments</span></a>
+          <a class="nav-dd-sub" href="/hipaa-risk-assessment/">HIPAA Risk Assessment</a>
+          <a class="nav-dd-sub" href="/healthcare-managed-security-services/">Managed Security</a>
+          <a class="nav-dd-item" href="/voice-data/"><strong>Voice &amp; Data</strong><span>Network, voice and patient-engagement connectivity</span></a>
+        </div>
+      </div>
       <a href="/about/">About</a>
-      <a href="/staff-augmentation/">Staff Augmentation</a>
-      <a href="/security/">Security</a>
-      <a href="/voice-data/">Voice &amp; Data</a>
-      <a href="/blog/" class="active">Blog</a>
+      <a href="/blog/" class="active" aria-current="page">Blog</a>
       <a href="/contact/">Contact</a>
       <a class="btn btn--primary nav-cta" href="/contact/">Start Assessment</a>
     </nav>
@@ -448,6 +455,6 @@ gtag('config','G-4NRDP2X7Q0');
   </div>
 </footer>
 
-<script src="../../script.js?v=20261202"></script>
+<script src="../../script.js?v=20261203"></script>
 </body>
 </html>

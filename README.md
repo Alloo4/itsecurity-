@@ -26,6 +26,14 @@ No build step and no dependencies (fonts load from Google Fonts).
 | `sitemap.xml`, `robots.txt` | For search engines |
 | `.htaccess` | Live-host settings: `www` redirect, old-address redirects and the security headers (ignored by Vercel). If you add an outside service such as a booking tool, chat widget or video, add its address to the `Content-Security-Policy` line or the browser will block it |
 
+## Header menu
+The menu is **Services ▾ · About · Blog · Contact · Start Assessment**, identical on every page.
+- **Services** is a dropdown (hover or click on desktop; a tap-to-expand section in the phone menu). It lists each service as a bold name with a one-line description, and smaller sub-pages indented under their service (HIPAA Risk Assessment and Managed Security sit under Security).
+- **To add a service page:** in every page's `<div class="nav-dd-panel">`, add
+  `<a class="nav-dd-item" href="/new-page/"><strong>Name</strong><span>One-line description</span></a>`
+  (or `<a class="nav-dd-sub" href="/new-page/">Name</a>` directly under its parent service). Also add it to the footer's Services list and `sitemap.xml`.
+- **Current page:** the matching link gets `class="… active" aria-current="page"`, and the Services button gets `active` on any service page.
+
 ## Branding
 - **Header:** teal linear logo (`itsn-logo-linear-teal.svg`)
 - **Footer:** white linear logo (`itsn-logo-linear-white.svg`)

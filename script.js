@@ -34,6 +34,15 @@ menuBtn.addEventListener('click',()=>{
   const open=nav.classList.toggle('open');
   menuBtn.setAttribute('aria-expanded',open?'true':'false');
 });
+// Services dropdown: click (or tap) opens and closes it; clicking elsewhere or pressing Escape closes it
+document.querySelectorAll('.nav-dd').forEach(dd=>{
+  const btn=dd.querySelector('.nav-dd-btn');
+  const set=o=>{dd.classList.toggle('open',o);btn.setAttribute('aria-expanded',o?'true':'false');};
+  btn.addEventListener('click',e=>{e.stopPropagation();set(!dd.classList.contains('open'));});
+  document.addEventListener('click',e=>{if(!dd.contains(e.target))set(false);});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dd.classList.contains('open')){set(false);btn.focus();}});
+  dd.addEventListener('focusout',e=>{if(!dd.contains(e.relatedTarget)&&window.matchMedia('(min-width:1141px)').matches)set(false);});
+});
 
 // ---------- forms (emailed to info@itsecuritynow.com via FormSubmit) ----------
 const FORM_ENDPOINT='https://formsubmit.co/ajax/info@itsecuritynow.com';
