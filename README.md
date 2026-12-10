@@ -62,7 +62,7 @@ Current articles:
 6. `ai-in-healthcare-applications/` — November 2026 (AI). Add links to the shadow AI article in section 6 and the HIPAA FAQ once that article is live.
 7. `healthcare-analytics-and-ai/` — November 2026 (AI). Hero/OG images are original graphics; the hero background is set in a small `<style>` block in the page head, not in `styles.css`.
 8. `healthcare-digital-transformation/` — December 2026 (Leadership). Calendar slot M3 W4. Hero/OG images are original graphics; the hero background is set in a small `<style>` block in the page head, not in `styles.css`. Planned publish date 2026-12-03: if it goes live on another day, change the date in the page (meta, JSON-LD, byline), the blog/home/author cards and `sitemap.xml`.
-9. `healthcare-workflow-automation/` — December 2026 (AI). Calendar slot M5 W2 (brought forward). Hero/OG images are original graphics; the hero background and a small callout style are set in a `<style>` block in the page head, not in `styles.css`. Planned publish date 2026-12-10: if it goes live on another day, change the date in the page (meta, JSON-LD), the blog/home/author cards and `sitemap.xml`. After it is live, link to it from section 12 of `ai-in-healthcare-applications/` and from "Where to start" in `healthcare-digital-transformation/`.
+9. `healthcare-workflow-automation/` — December 2026 (AI). Calendar slot M5 W2 (brought forward). Hero/OG images are original graphics; the hero background and a small callout style are set in a `<style>` block in the page head, not in `styles.css`. Planned publish date 2026-12-10: if it goes live on another day, change the date in the page (meta, JSON-LD), the blog/home/author cards and `sitemap.xml`. Linked from section 12 of `ai-in-healthcare-applications/`, step 4 of "Where to start" in `healthcare-digital-transformation/` and "Strengthening operational performance" in `healthcare-analytics-and-ai/`, so upload all four articles together.
 
 ### Adding a new article
 1. Copy an existing article folder to `blog/<new-slug>/` and replace the content. Update:
@@ -90,7 +90,7 @@ Article helpers in `styles.css`:
 - **Titles and descriptions:** keep titles to 60 characters or fewer with the search term first, and descriptions to 155 or fewer.
 - **Structured data:** Organization + WebSite (home), Service + BreadcrumbList + FAQPage (service pages), BlogPosting + FAQPage + BreadcrumbList (articles). FAQs are written directly in each page's HTML; if you edit a question or answer, edit the matching FAQPage block in that page's `<head>` too.
 - **Share image:** `assets/og/itsn-share.png` (1200×630) is the default `og:image`; articles use their own.
-- **Internal links:** each service page ends with related services and three related articles; each article ends with two related articles.
+- **Internal links:** each service page ends with related services and three related articles; each article ends with two or three related articles (three fill one row; four or five leave a gap).
 - **Headlines:** each service page's H1 names the service (the search term); the brand slogan sits directly beneath it as `.hero-slogan`.
 - **Profiles:** the Organization data links the LinkedIn company page, and the footer links to it on every page.
 - **Cache version:** the host tells browsers to keep `styles.css` and `script.js` for a year, so every page loads them as `styles.css?v=DATE`. After editing either file, change that `?v=` value in every page (for example to today's date) or phones keep showing the old styling.
