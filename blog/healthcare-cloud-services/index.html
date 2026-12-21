@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthcare Cloud Services: Strategy, Security &amp; ROI</title>
+<meta name="description" content="What healthcare cloud services change for security, resilience, AI readiness and ROI, plus a roadmap for your next infrastructure decision.">
+<meta name="author" content="Dan Drees">
+<link rel="canonical" href="https://itsecuritynow.com/blog/healthcare-cloud-services/">
+<meta name="theme-color" content="#0a1526">
+<meta name="google-site-verification" content="ad7PQXWMNEEGkjTGOML4ZclIOk3AJ6ymcZn1l1d2bYY">
+<meta name="google-site-verification" content="79mfcSNkLrEv2N64Ms3ijmbt0zzdlX3jOVIeYQbFWq4">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="IT Security Now (ITSN)">
+<meta property="og:title" content="Healthcare Cloud Services: Why Healthcare Organizations Are Rethinking Infrastructure">
+<meta property="og:description" content="What healthcare cloud services change for security, resilience, AI readiness and ROI, plus a roadmap for your next infrastructure decision.">
+<meta property="og:url" content="https://itsecuritynow.com/blog/healthcare-cloud-services/">
+<meta property="og:image" content="https://itsecuritynow.com/assets/blog/healthcare-cloud-services/cloud-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:modified_time" content="2026-12-22">
+<meta property="article:section" content="Cloud">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Healthcare Cloud Services: Why Healthcare Organizations Are Rethinking Infrastructure">
+<meta name="twitter:description" content="What healthcare cloud services change for security, resilience, AI readiness and ROI, plus a roadmap for your next infrastructure decision.">
+<meta name="twitter:image" content="https://itsecuritynow.com/assets/blog/healthcare-cloud-services/cloud-og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional"></noscript>
+<link rel="stylesheet" href="../../styles.css?v=20261203">
+<link rel="icon" type="image/svg+xml" href="../../assets/logos/svg/itsn-icon-teal.svg">
+<link rel="apple-touch-icon" href="../../assets/logos/png/itsn-icon-square-teal-bg.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Healthcare Cloud Services: Why Healthcare Organizations Are Rethinking Infrastructure",
+  "description": "What healthcare cloud services change for security, resilience, AI readiness and ROI, plus a roadmap for your next infrastructure decision.",
+  "image": "https://itsecuritynow.com/assets/blog/healthcare-cloud-services/cloud-og.jpg",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "author": {
+    "@type": "Person",
+    "@id": "https://itsecuritynow.com/authors/dan-drees/#person",
+    "name": "Dan Drees",
+    "jobTitle": "Founder",
+    "url": "https://itsecuritynow.com/authors/dan-drees/",
+    "sameAs": "https://www.linkedin.com/in/dandrees/",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "IT Security Now (ITSN)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "IT Security Now (ITSN)"
+  },
+  "mainEntityOfPage": "https://itsecuritynow.com/blog/healthcare-cloud-services/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are healthcare cloud services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Healthcare cloud services include cloud-based infrastructure, storage, security, analytics, disaster recovery and AI platforms used to support clinical and operational systems. Organizations may use public, private or hybrid cloud environments depending on their requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is cloud computing secure enough for healthcare organizations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when it's properly designed, configured and governed. Healthcare organizations still need to address HIPAA requirements, access controls, encryption, vendor oversight, monitoring and incident response. Moving to the cloud doesn't make an organization compliant on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a cloud provider need to sign a business associate agreement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if it creates, receives, maintains or transmits ePHI on your behalf. HHS says that applies even when the provider stores only encrypted data and doesn't have the key. Confirm that the agreement covers every service you plan to use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are healthcare organizations evaluating Microsoft Azure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Azure can integrate with existing Microsoft investments, including Microsoft 365, Entra ID, Power BI and Microsoft security tools. It also provides infrastructure, analytics and AI capabilities. Whether it's the right fit depends on your workloads and priorities."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does cloud adoption support healthcare AI initiatives?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cloud platforms can provide the scalable computing, data integration, analytics services and security capabilities that AI workloads need. Successful adoption also requires data governance, clinical oversight and appropriate privacy protections."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is hybrid cloud better than moving everything to the public cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. Hybrid cloud can be the right choice when organizations need to keep certain applications or data local while using cloud services for other workloads. The right approach depends on clinical requirements, security, performance, cost and operational complexity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should healthcare leaders measure cloud ROI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Measure business outcomes alongside infrastructure costs. Useful metrics include recovery time, application deployment speed, security performance, scalability, operating costs and the ability to support new clinical or digital initiatives. Set the baseline before you migrate."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://itsecuritynow.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://itsecuritynow.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Healthcare Cloud Services: Why Healthcare Organizations Are Rethinking Infrastructure",
+      "item": "https://itsecuritynow.com/blog/healthcare-cloud-services/"
+    }
+  ]
+}
+</script>
+<!-- Google Analytics (GA4). Only counts visits on the live domain, not the Vercel preview or local testing. -->
+<script>if(!/(^|\.)itsecuritynow\.com$/.test(location.hostname))window['ga-disable-G-4NRDP2X7Q0']=true;</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4NRDP2X7Q0"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-4NRDP2X7Q0');
+</script>
+<style>
+.page-hero--cloud::before{background-image:
+    radial-gradient(560px 300px at 50% -10%,rgba(73,163,199,.24),transparent 70%),
+    linear-gradient(180deg,rgba(10,21,38,.60) 0%,rgba(10,21,38,.90) 62%,var(--bg) 100%),
+    url("/assets/blog/healthcare-cloud-services/cloud-hero.webp")}
+.article-callout .callout-title{color:var(--text);margin-bottom:8px}
+.article-callout > :last-child{margin-bottom:0}
+.article-callout ul{margin-bottom:0}
+</style>
+</head>
+
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="IT Security Now home">
+      <img class="brand-logo" src="../../assets/logos/svg/itsn-logo-linear-teal.svg" alt="IT Security Now" width="792" height="151">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <div class="nav-dd">
+        <button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="servicesMenu">Services<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-dd-panel" id="servicesMenu">
+          <a class="nav-dd-item" href="/staff-augmentation/"><strong>Staff Augmentation</strong><span>Vetted IT, cloud and security specialists on your team</span></a>
+          <a class="nav-dd-item" href="/security/"><strong>Security</strong><span>Cybersecurity and HIPAA compliance for regulated environments</span></a>
+          <a class="nav-dd-sub" href="/hipaa-risk-assessment/">HIPAA Risk Assessment</a>
+          <a class="nav-dd-sub" href="/healthcare-managed-security-services/">Managed Security</a>
+          <a class="nav-dd-item" href="/voice-data/"><strong>Voice &amp; Data</strong><span>Network, voice and patient-engagement connectivity</span></a>
+        </div>
+      </div>
+      <a href="/about/">About</a>
+      <a href="/blog/" class="active" aria-current="page">Blog</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn btn--primary nav-cta" href="/contact/">Start Assessment</a>
+    </nav>
+
+    <div class="header-cta">
+      <a class="btn btn--primary btn--sm" href="/contact/">Start Assessment</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero page-hero--cloud"><div class="wrap">
+    <span class="eyebrow">◆ Cloud</span>
+    <h1 style="max-width:24ch;text-wrap:balance">Healthcare Cloud Services: Why Healthcare Organizations Are Rethinking Infrastructure</h1>
+    <div class="article-meta"><span>By <a href="/authors/dan-drees/">Dan Drees</a></span><span>December 2026</span><span>17 min read</span></div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <div class="article-body">
+      <a class="back-link" href="/blog/">&larr; Back to all articles</a>
+
+      <h2>Infrastructure has become a leadership issue</h2>
+<p>Healthcare leaders don't lose sleep over servers. They lose sleep over patient access, clinician shortages, cybersecurity risk, margin pressure and the expectation that healthcare should somehow become faster, more personalized and more digital at the same time. Preferably without increasing the budget.</p>
+<p>The challenge is that infrastructure now influences every one of those priorities. For years, infrastructure decisions lived mostly within IT. As long as systems stayed online, few executives thought much about what sat behind their applications.</p>
+<p>That has changed. Infrastructure now shapes an organization's ability to use AI, support clinicians, secure patient data, recover from cyberattacks, enable analytics and scale services efficiently. That's why healthcare cloud services are no longer just an IT conversation. They're a leadership conversation.</p>
+<p><strong>Our view:</strong> the organizations best positioned for the long term treat infrastructure as a business capability, not simply a technology asset. And business capabilities deserve considerably more strategic attention than deciding which server needs replacing next.</p>
+      <h2>A familiar conversation, usually involving an expensive server</h2>
+<p>There's a scenario that plays out regularly in healthcare technology planning. A leadership team gathers to review an upcoming infrastructure investment, and the IT team has done its homework. Servers are approaching end of life. Storage is getting tight. Backup infrastructure needs attention. Licensing costs are climbing. And naturally, everything seems to need replacing at approximately the same time. Funny how that works.</p>
+<p>The proposed investment is substantial. Finance asks whether the organization can extend the existing equipment another year. IT explains why that's probably not a great idea. Someone mentions cybersecurity. Someone else asks whether the organization really needs all that storage. Eventually, the conversation arrives at the question that should have been asked at the beginning:</p>
+<p>"If we were building this organization from scratch today, would we build it this way?"</p>
+<p>That's usually when things get interesting, because the answer is often no. Not because the existing infrastructure was poorly designed; it may have served the organization exceptionally well for years. But patient expectations, cybersecurity threats and the business itself have changed, and AI has entered the conversation. Infrastructure designed for yesterday's healthcare environment is now being asked to support an entirely different operating model.</p>
+<p>The organization isn't necessarily facing a server problem. It's facing a flexibility problem. Replacing every aging piece of hardware with a newer version of the same thing may solve the immediate issue without addressing the larger one. Modernizing infrastructure and modernizing the organization are not the same thing.</p>
+      <h2>The strongest cloud cases aren't built on cost savings alone</h2>
+<p>One of the most common misconceptions about cloud adoption is that it's primarily a cost-reduction strategy. That thinking made sense a decade ago. It's increasingly incomplete today.</p>
+<p><strong>Our view:</strong> the healthcare organizations getting the most from cloud services aren't simply chasing cheaper storage or lower hardware costs. They're after agility: the ability to deploy, integrate, recover, scale and adapt faster in an environment where patient expectations, threats, regulations and technology keep changing, and budgets don't always keep pace. Cloud infrastructure can help, provided it's implemented with a clear strategy. That last part matters.</p>
+<div class="article-callout">
+<p class="callout-title"><strong>The numbers tell an interesting story</strong></p>
+<p>In <a href="https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows" target="_blank" rel="noopener">Flexera's 2026 State of the Cloud Report</a>, a global survey of 753 cloud decision-makers and users:</p>
+<ul>
+<li>Respondents estimated that 29% of their infrastructure-as-a-service (IaaS) and platform-as-a-service (PaaS) spending is wasted, the first increase in five years.</li>
+<li>85% said managing cloud spend remains a top challenge.</li>
+<li>64% now <a href="https://flexera.com/blog/finops/the-new-era-of-cloud-what-2026-data-tells-us-about-spend-scale-and-strategy" target="_blank" rel="noopener">measure the value delivered to business units</a>, up 12 percentage points in a year. Cost efficiency (81%) is still the most common way organizations track cloud progress, according to <a href="https://www.flexera.com/blog/cloud/cloud-computing-trends-2024/" target="_blank" rel="noopener">Flexera's summary of the findings</a>.</li>
+</ul>
+</div>
+<p>Think about that for a moment. Organizations move to the cloud to improve efficiency, yet many struggle to manage the cost of the infrastructure meant to deliver it. That's not an argument against cloud adoption. It's an argument against cloud adoption without financial governance.</p>
+<p>Moving an inefficient workload to the cloud doesn't magically make it efficient. It just gives the inefficiency a monthly subscription. The real opportunity is designing infrastructure that supports where the organization is going rather than continually reinvesting in where it's been.</p>
+      <h2>Organizations that fall behind often treat infrastructure as a cost center</h2>
+<p>Many healthcare organizations still evaluate infrastructure through a narrow financial lens. How much will it cost? What will it save? When will we see a return? Reasonable questions, but no longer sufficient, because infrastructure now influences clinical innovation, productivity, data access, AI readiness, cybersecurity and business continuity. Healthcare leaders are used to judging clinical investments by their outcomes. Infrastructure deserves the same treatment, the "start with the problem, not the platform" case we made in <a href="/blog/healthcare-digital-transformation/">Healthcare Digital Transformation: Why So Many Initiatives Fall Short</a>.</p>
+<p>Consider two organizations making similar investments. One replaces aging servers and celebrates finishing on budget. The other modernizes its environment, improves disaster recovery, strengthens security and builds the foundation for analytics and AI. Both may have spent similar amounts. Only one fundamentally improved its capabilities.</p>
+<p>The objective isn't to spend less on infrastructure. It's to get more value from every infrastructure dollar. Occasionally, that means challenging a purchasing process that's been running on autopilot for the better part of a decade.</p>
+      <h2>The future of healthcare runs on data</h2>
+<p>Nearly every major healthcare initiative depends on data: AI, population health, care coordination, predictive analytics and interoperability. Healthcare has become exceptionally good at generating information. Finding it, connecting it and making it useful? That's another conversation.</p>
+<p>The EHR holds one piece of the picture. The revenue cycle platform holds another. Patient engagement systems, imaging platforms and connected medical devices add more. Individually, these systems may work well. Collectively, they don't always communicate particularly well.</p>
+<p>Cloud platforms can help organizations consolidate, integrate, govern and analyze data. But without clear data ownership, interoperability standards and governance, organizations risk building a more expensive version of the same fragmented environment. Moving data into the cloud doesn't automatically make it intelligent. It simply changes where the confusion lives.</p>
+<p>The opportunity is a data foundation that helps leaders make better decisions and gives clinicians relevant information when they need it. Our guide to <a href="/blog/healthcare-analytics-and-ai/">healthcare analytics and AI</a> shows what that looks like in practice.</p>
+      <h2>AI is exposing infrastructure limitations</h2>
+<p>Every healthcare technology conference eventually arrives at the same topic: artificial intelligence. Understandably so. AI has real potential in documentation, predictive analytics, patient engagement, operations and decision support, and our <a href="/blog/ai-in-healthcare-applications/">executive's guide to 15 real-world AI applications</a> shows where it's already helping.</p>
+<p>But many organizations approaching AI discover they don't have an AI problem. They have an infrastructure problem. <strong>Our view:</strong> some organizations have AI ambitions rather than AI strategies. Successful AI depends on the capabilities beneath the platform:</p>
+<ul>
+<li>Data quality and accessibility</li>
+<li>Integration between clinical and operational systems</li>
+<li>Security and identity management</li>
+<li>Data governance</li>
+<li>Scalable computing resources</li>
+<li>Clear operational ownership</li>
+</ul>
+<div class="article-callout">
+<p class="callout-title"><strong>What the 2026 research reveals</strong></p>
+<p>At HIMSS26 in March 2026, HIMSS researchers presented <a href="https://app.himssconference.com/event/himss-2026/planning/UGxhbm5pbmdfMzMwMzYxOA==" target="_blank" rel="noopener">an analysis of Digital Health Indicator assessments from 253 healthcare organizations in 12 countries</a>, prepared by the HIMSS Office of Scientific Research. According to the session summary, governance and workforce capacity consistently ranked highest, while person-enabled health and predictive analytics lagged in every country. The assessments were self-reported.</p>
+</div>
+<p>That research measures digital maturity, not cloud readiness. But it points to something executives should recognize: technology ambition doesn't automatically translate into operational readiness. An organization can buy an impressive AI solution and still struggle to get value from it if its data, governance and integration can't support it. It's a little like buying a high-performance sports car and discovering your driveway is a dirt road.</p>
+<p>AI readiness begins long before you select an AI vendor. It begins with knowing whether your data, infrastructure, governance and security can support the outcomes you want.</p>
+      <h2>Security is no longer the reason to avoid the cloud</h2>
+<p>For years, security was one of the main reasons healthcare organizations hesitated to move workloads into the cloud. The concern was understandable: patient information is highly sensitive, and a security incident can reach directly into clinical operations.</p>
+<p><strong>Our view:</strong> the more useful question today is whether your existing environment can match the security capabilities, visibility and resilience of modern cloud platforms, whose identity, encryption, monitoring and recovery tools can be valuable for teams with limited security resources.</p>
+<p>But let's be clear. The cloud isn't automatically secure. A poorly configured cloud environment can be just as vulnerable as an aging on-premises system. Sometimes more so.</p>
+<p>Responsibility is shared, and it's worth getting in writing. According to HHS <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html" target="_blank" rel="noopener">guidance on HIPAA and cloud computing</a>, a cloud provider that creates, receives, maintains or transmits electronic protected health information (ePHI) for you is a business associate, even if it stores only encrypted data and doesn't hold the key, so you need a business associate agreement (BAA) with it. You're also expected to understand the provider's environment well enough to do your own risk analysis, and where you and the provider each manage some security controls, HHS says those responsibilities should be documented.</p>
+<p>In practice, the provider secures its underlying infrastructure. You remain responsible for how you configure services, manage identities, protect data and govern access. That's easy to overlook until someone discovers an application has considerably more access than anyone intended.</p>
+<div class="article-callout">
+<p class="callout-title"><strong>The financial consequences are significant</strong></p>
+<p>IBM's <a href="https://www.ibm.com/reports/data-breach" target="_blank" rel="noopener">Cost of a Data Breach Report 2026</a> put the global average cost of a breach at a record $4.99 million, up 12% in a year. The study covered breaches at 602 organizations between March 2025 and February 2026, <a href="https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average" target="_blank" rel="noopener">according to IBM</a>. Healthcare again had the highest breach costs of any industry, averaging $6.64 million per incident, <a href="https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/" target="_blank" rel="noopener">The HIPAA Journal reported</a>.</p>
+</div>
+<p>Cybersecurity isn't simply a technology expense. It's an enterprise risk management responsibility. Approach cloud security through established frameworks and practices:</p>
+<ul>
+<li><a href="https://www.hhs.gov/hipaa/for-professionals/security/index.html" target="_blank" rel="noopener">HIPAA Security Rule</a> requirements</li>
+<li>The <a href="https://doi.org/10.6028/NIST.CSWP.29" target="_blank" rel="noopener">NIST Cybersecurity Framework (CSF) 2.0</a></li>
+<li><a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener">Zero trust</a> principles</li>
+<li>Identity and access governance</li>
+<li>Continuous security monitoring</li>
+<li>Vendor risk management</li>
+</ul>
+<p>The discussion is no longer cloud versus security. It's how to design, operate and govern cloud environments securely, with security built into the architecture from the start. If you don't have the people to watch a cloud environment around the clock, our guide to <a href="/blog/healthcare-managed-security-services/">healthcare managed security services</a> explains the options.</p>
+      <h2>Where Microsoft Azure fits</h2>
+<p>For healthcare organizations already invested in the Microsoft ecosystem, Azure is a logical platform to evaluate. Many already rely on Microsoft 365, Teams, Entra ID, Power BI, Power Platform, Microsoft Defender and, increasingly, Copilot. Azure can extend those investments into infrastructure, analytics, security and AI services, which can simplify integration. Healthcare organizations may evaluate, for example:</p>
+<ul>
+<li>Azure infrastructure services for application hosting and modernization</li>
+<li><a href="https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview" target="_blank" rel="noopener">Microsoft Fabric</a>, which includes Power BI, for analytics and operational reporting</li>
+<li><a href="https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra" target="_blank" rel="noopener">Microsoft Entra ID</a> for identity and access management</li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction" target="_blank" rel="noopener">Microsoft Defender for Cloud</a> for cloud security posture management</li>
+<li>Azure's AI services for approved AI workloads</li>
+<li><a href="https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-overview" target="_blank" rel="noopener">Azure Backup and Azure Site Recovery</a> for backup and disaster recovery</li>
+</ul>
+<p>Whatever the platform, confirm that the provider's BAA covers the specific services you plan to use. Microsoft, for example, says it <a href="https://learn.microsoft.com/azure/compliance/offerings/offering-hipaa-us" target="_blank" rel="noopener">offers its HIPAA BAA through the Microsoft Product Terms for in-scope Azure services</a>, and that using Azure doesn't automatically make a solution compliant; the customer remains responsible for its own compliance.</p>
+<p>Azure isn't automatically the right answer for every workload. Neither is AWS, Google Cloud or any other platform. Evaluate providers on your existing architecture, application requirements, interoperability needs, security capabilities, operating costs and long-term objectives.</p>
+<p>Vendor familiarity is valuable. Vendor dependency deserves a separate conversation. The goal isn't to become more invested in a technology ecosystem. It's to become more capable as a healthcare organization.</p>
+      <h2>Resilience has become a board-level discussion</h2>
+<p>Every HIPAA-covered organization is supposed to have a disaster recovery plan. Some have even tested it recently. That distinction becomes rather important when something actually goes wrong.</p>
+<p>The Security Rule's <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308" target="_blank" rel="noopener">contingency plan standard</a> requires a data backup plan, a disaster recovery plan and an emergency mode operation plan. Periodic testing of those plans, and an analysis of which applications and data matter most, are "addressable" specifications.</p>
+<p><strong>Our view:</strong> cyberattacks, vendor outages, network failures and natural disasters have made one thing clear. Disruption is inevitable. The strategic question is how quickly you can restore critical services. In healthcare, downtime can disrupt EHR access, clinical documentation, medication workflows, diagnostics, scheduling, revenue cycle and communication between care teams.</p>
+<div class="article-callout">
+<p class="callout-title"><strong>Downtime has a measurable financial impact</strong></p>
+<p>In Uptime Institute's <a href="https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf" target="_blank" rel="noopener">Annual Outage Analysis 2026</a>, 57% of respondents to its 2025 annual survey said their most recent major outage cost more than $100,000. For the second year in a row, one in five said their most recent impactful outage cost more than $1 million. These are cross-industry data center and IT figures, not healthcare-specific costs, but a prolonged outage in a hospital can also delay treatment.</p>
+</div>
+<p>Cloud infrastructure can support stronger resilience through geographic redundancy, modern backup and automated recovery. But resilience doesn't come from buying cloud services. It comes from designing for failure. Healthcare leaders should be able to answer:</p>
+<ul>
+<li>Which systems are essential to patient care?</li>
+<li>How long can those systems be unavailable?</li>
+<li>How much data loss is acceptable?</li>
+<li>Which applications depend on external vendors?</li>
+<li>When was the last successful recovery test?</li>
+<li>Can clinical teams continue operating safely during an outage?</li>
+</ul>
+<p>Those answers should set your recovery time objectives (RTOs), recovery point objectives (RPOs) and business continuity investments. Because a disaster recovery plan that has never been tested is really just a very optimistic document. And optimism, while admirable, isn't much of a recovery strategy.</p>
+      <h2>The real cloud ROI often surprises leaders</h2>
+<p>Many healthcare organizations begin evaluating cloud services expecting infrastructure savings. Some achieve them. Others discover that cloud costs need more active management than they anticipated. That's not necessarily a failure. It depends on what the organization gained.</p>
+<p>Traditional business cases focus on hardware, data center costs, licensing, maintenance, storage and IT administration. Those matter, but they don't capture the full impact. Cloud modernization may also create value through faster deployments, improved resilience, better data access, stronger security and less time to launch new services. The challenge is measuring them, so set business metrics before implementation. For example:</p>
+<div class="article-table-wrap">
+<table class="article-table">
+<thead>
+<tr>
+<th scope="col">Business objective</th>
+<th scope="col">Measure of success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Improve resilience</th>
+<td>Recovery time and successful recovery tests</td>
+</tr>
+<tr>
+<th scope="row">Accelerate innovation</th>
+<td>Time required to deploy new applications</td>
+</tr>
+<tr>
+<th scope="row">Improve security</th>
+<td>Reduction in critical exposures and remediation time</td>
+</tr>
+<tr>
+<th scope="row">Support growth</th>
+<td>Time needed to provision capacity for new locations</td>
+</tr>
+<tr>
+<th scope="row">Improve financial performance</th>
+<td>Total cost of ownership and cloud consumption</td>
+</tr>
+<tr>
+<th scope="row">Enable analytics</th>
+<td>Time required to integrate and access approved data</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The goal isn't to justify cloud adoption after the fact. It's to establish what success looks like before the investment. Because "we migrated 40 servers" is a project milestone. It isn't a business outcome.</p>
+      <h2>Hybrid cloud isn't a compromise. It's a strategy.</h2>
+<p>Despite years of predictions that everything would move to the public cloud, hybrid remains the norm. In <a href="https://www.flexera.com/blog/cloud/cloud-computing-trends-2024/" target="_blank" rel="noopener">Flexera's 2026 survey</a>, 73% of respondents across industries said they use hybrid cloud.</p>
+<p>There are good reasons for that in healthcare. Some clinical applications have specific latency or integration requirements. Certain medical devices depend on local connectivity. Some legacy applications aren't practical to migrate. Other workloads benefit from cloud scalability and managed services. The right answer is rarely all cloud or all on-premises.</p>
+<p>A thoughtful hybrid strategy weighs clinical dependencies, data residency and security, network reliability, recovery capabilities, integration complexity, performance and long-term operating costs. It also needs a clear network design, which our guide to <a href="/blog/healthcare-network-security-best-practices/">healthcare network security</a> covers.</p>
+<p><strong>Our view:</strong> the strongest cloud strategies are driven by business requirements, not ideology. Healthcare doesn't need another technology debate where everyone picks a side. It needs an architecture that works. Preferably one that doesn't require an emergency meeting every time an application needs more capacity.</p>
+      <h2>What the 2026 research tells healthcare leaders</h2>
+<p><strong>Our analysis:</strong> step back from the individual statistics and a larger picture emerges. Cloud adoption is maturing, but cost management remains difficult. Digital ambition is running ahead of readiness. Breaches and outages remain expensive. The common thread isn't technology. It's execution. That means asking harder questions before approving the next project:</p>
+<ul>
+<li>Are we improving resilience or simply changing hosting providers?</li>
+<li>Are we enabling AI or adding another disconnected platform?</li>
+<li>Are we reducing operational complexity or relocating it?</li>
+<li>Are we strengthening security or assuming the cloud provider handles everything?</li>
+<li>Are we measuring business outcomes or celebrating completed migrations?</li>
+</ul>
+<p>These aren't questions IT should answer alone. They belong in executive planning discussions.</p>
+      <h2>Where to start: a practical roadmap</h2>
+<ol>
+<li><strong>Inventory before you decide.</strong> List your applications and data, who owns each, what each depends on and which support patient care. The Security Rule's <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308" target="_blank" rel="noopener">contingency plan standard</a> already calls for this kind of criticality analysis.</li>
+<li><strong>Set recovery targets with clinical leaders.</strong> Agree on RTOs and RPOs for the systems that matter most, then design and budget to meet them.</li>
+<li><strong>Decide workload by workload.</strong> Move it, modernize it, keep it on-premises or retire it. Hybrid is a legitimate answer.</li>
+<li><strong>Get responsibilities in writing.</strong> Sign a BAA with every provider that handles ePHI, confirm it covers the services you'll use, and document who owns which security controls. <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html" target="_blank" rel="noopener">HHS notes</a> that a service level agreement can also cover backup, recovery and the return of your data when the contract ends.</li>
+<li><strong>Put financial governance in place first.</strong> Give every workload an owner and a budget, tag resources so costs can be traced, and review spend with finance monthly.</li>
+<li><strong>Set a baseline.</strong> Measure the metrics in the table above before you move, so you can show what changed.</li>
+<li><strong>Test recovery, then keep testing.</strong> Restore a critical system for real, have clinical teams practice downtime procedures, and repeat both on a schedule.</li>
+</ol>
+      <h2>What this means for IT leaders</h2>
+<p>The cloud changes where IT spends its effort: fewer hours on hardware, more on configuration, identity, contracts and cost.</p>
+<ul>
+<li><strong>Treat configuration as the main risk.</strong> <strong>Our view:</strong> in the cloud, most of the risk you control sits in settings: identities, permissions, network exposure, storage access and logging. Use posture management tools and review high-risk changes before they go live.</li>
+<li><strong>Make identity the perimeter.</strong> NIST's <a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener">zero trust architecture</a> moves defenses away from network perimeters and toward users, assets and resources. Give every person, workload and integration its own identity with only the access it needs.</li>
+<li><strong>Watch the service boundary.</strong> A BAA covers in-scope services, not everything in a provider's console. Check coverage before ePHI goes into a new service, including new AI features.</li>
+<li><strong>Update your risk analysis.</strong> HHS <a href="https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html" target="_blank" rel="noopener">guidance on risk analysis</a> says it should be ongoing and updated when new technology is adopted; a migration qualifies. Our <a href="/hipaa-risk-assessment/">HIPAA risk assessment</a> page explains what that review covers.</li>
+<li><strong>Plan the exit.</strong> Know how you would get your data back, in what format and how fast. <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html" target="_blank" rel="noopener">HHS says</a> a service level agreement must not prevent you from accessing your ePHI.</li>
+</ul>
+      <h2>Where ITSN fits</h2>
+<p>ITSN works with healthcare and health-tech organizations as a <a href="/about/">vendor-neutral partner</a>. Cloud modernization sits in our Cloud &amp; Infrastructure practice and touches <a href="/security/">Security &amp; Compliance</a>. We help organizations identify where technology can address real problems, such as an approaching infrastructure refresh, recovery plans that haven't been tested or data that isn't ready for AI, evaluate options without a product to push, and put the security and governance in place so new systems can be used safely. That includes infrastructure modernization strategies, cloud adoption guidance, security assessments and vendor selection support.</p>
+      <h2>The strategic question isn't "Should we move to the cloud?"</h2>
+<p>Let's return to that infrastructure planning meeting, and the question that changed the conversation: "If we were building this organization from scratch today, would we build it this way?"</p>
+<p>It's worth asking before every major infrastructure investment. Not because everything belongs in the cloud. It doesn't. Not because cloud services automatically reduce costs. They don't. And certainly not because replacing one technology platform with another qualifies as transformation. It doesn't.</p>
+<p>The real question is whether your infrastructure accelerates your strategy or quietly constrains it. Can you adopt AI responsibly? Recover quickly from disruption? Support growth without continually rebuilding systems? Give clinicians secure access to the information they need? Those are the capabilities that matter.</p>
+<p>The future of healthcare won't be determined by which organizations move the most infrastructure to the cloud. It will be determined by which organizations build the flexibility to adapt. And sometimes the most expensive infrastructure decision isn't the one with the largest price tag. It's spending another five years maintaining an environment that no longer supports where your organization needs to go.</p>
+<p>That's a difficult line item to explain in a budget meeting.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>What are healthcare cloud services?<span class="pm"></span></summary><p>Healthcare cloud services include cloud-based infrastructure, storage, security, analytics, disaster recovery and AI platforms used to support clinical and operational systems. Organizations may use public, private or hybrid cloud environments depending on their requirements.</p></details>
+        <details><summary>Is cloud computing secure enough for healthcare organizations?<span class="pm"></span></summary><p>Yes, when it&#x27;s properly designed, configured and governed. Healthcare organizations still need to address HIPAA requirements, access controls, encryption, vendor oversight, monitoring and incident response. Moving to the cloud doesn&#x27;t make an organization compliant on its own.</p></details>
+        <details><summary>Does a cloud provider need to sign a business associate agreement?<span class="pm"></span></summary><p>Yes, if it creates, receives, maintains or transmits ePHI on your behalf. HHS says that applies even when the provider stores only encrypted data and doesn&#x27;t have the key. Confirm that the agreement covers every service you plan to use.</p></details>
+        <details><summary>Why are healthcare organizations evaluating Microsoft Azure?<span class="pm"></span></summary><p>Azure can integrate with existing Microsoft investments, including Microsoft 365, Entra ID, Power BI and Microsoft security tools. It also provides infrastructure, analytics and AI capabilities. Whether it&#x27;s the right fit depends on your workloads and priorities.</p></details>
+        <details><summary>How does cloud adoption support healthcare AI initiatives?<span class="pm"></span></summary><p>Cloud platforms can provide the scalable computing, data integration, analytics services and security capabilities that AI workloads need. Successful adoption also requires data governance, clinical oversight and appropriate privacy protections.</p></details>
+        <details><summary>Is hybrid cloud better than moving everything to the public cloud?<span class="pm"></span></summary><p>Not necessarily. Hybrid cloud can be the right choice when organizations need to keep certain applications or data local while using cloud services for other workloads. The right approach depends on clinical requirements, security, performance, cost and operational complexity.</p></details>
+        <details><summary>How should healthcare leaders measure cloud ROI?<span class="pm"></span></summary><p>Measure business outcomes alongside infrastructure costs. Useful metrics include recovery time, application deployment speed, security performance, scalability, operating costs and the ability to support new clinical or digital initiatives. Set the baseline before you migrate.</p></details>
+      </div>
+
+      <div class="article-callout article-disclaimer"><strong>Disclaimer:</strong> This article is for general information only. It is not legal, regulatory, compliance or professional advice, and reading it does not create a client relationship with ITSN. Figures and events are reported as published by the sources listed below on their stated dates and may since have changed; check the original source before relying on them. Companies and organizations are named only to describe publicly reported events, and no wrongdoing is implied. Microsoft, Azure, Microsoft 365, Teams, Entra, Fabric, Power BI, Power Platform, Microsoft Defender and Copilot are trademarks of the Microsoft group of companies. AWS and Google Cloud are trademarks of their respective owners. ITSN is not affiliated with Flexera, HHS, HIMSS, IBM, NIST or Uptime Institute.</div>
+
+      <h2 id="references">References</h2>
+      <p class="refs-note">Sources are linked where they are cited in the article. Statistics are attributed to the original publisher wherever one exists; where a figure is only available through a news report, that report is cited.</p>
+      <ol class="article-refs">
+          <li>Administrative safeguards, 45 C.F.R. § 164.308 (2026). <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308" target="_blank" rel="noopener">https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308</a></li>
+          <li>Alder, S. (2026, July 29). <em>Global data breach cost rises 12% to almost $5 million</em>. The HIPAA Journal. <a href="https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/" target="_blank" rel="noopener">https://www.hipaajournal.com/2026-cost-data-breach-study-ibm/</a></li>
+          <li>Donnellan, D., Lawrence, A., &amp; Weinschenk, R. (2026, May). <em>Annual outage analysis 2026: The causes and impacts of IT and data center outages</em> (UII Keynote Report 201). Uptime Institute. <a href="https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf" target="_blank" rel="noopener">https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf</a></li>
+          <li>Flexera. (2026a, March 18). <em>Flexera 2026 State of the Cloud Report: The convergence of cloud and value</em>. <a href="https://www.flexera.com/blog/cloud/cloud-computing-trends-2024/" target="_blank" rel="noopener">https://www.flexera.com/blog/cloud/cloud-computing-trends-2024/</a></li>
+          <li>Flexera. (2026b, March 18). <em>Flexera finds cloud value is rising while AI waste grows</em> [Press release]. <a href="https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows" target="_blank" rel="noopener">https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows</a></li>
+          <li>Flexera. (2026c, March 30). <em>The new era of cloud: What 2026 data tells us about spend, scale and strategy</em>. <a href="https://flexera.com/blog/finops/the-new-era-of-cloud-what-2026-data-tells-us-about-spend-scale-and-strategy" target="_blank" rel="noopener">https://flexera.com/blog/finops/the-new-era-of-cloud-what-2026-data-tells-us-about-spend-scale-and-strategy</a></li>
+          <li>IBM. (2026a). <em>Cost of a data breach report 2026</em>. <a href="https://www.ibm.com/reports/data-breach" target="_blank" rel="noopener">https://www.ibm.com/reports/data-breach</a></li>
+          <li>IBM. (2026b, July 29). <em>IBM study: One in four malicious breaches are AI-enabled, costing companies $6 million on average</em> [Press release]. <a href="https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average" target="_blank" rel="noopener">https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average</a></li>
+          <li>Microsoft. (2023, April 6). <em>HIPAA (US)</em>. Microsoft Learn. <a href="https://learn.microsoft.com/azure/compliance/offerings/offering-hipaa-us" target="_blank" rel="noopener">https://learn.microsoft.com/azure/compliance/offerings/offering-hipaa-us</a></li>
+          <li>Microsoft. (2026a, March 31). <em>What is Microsoft Fabric</em>. Microsoft Learn. <a href="https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview" target="_blank" rel="noopener">https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview</a></li>
+          <li>Microsoft. (2026b, June 18). <em>What is Microsoft Entra?</em> Microsoft Learn. <a href="https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra" target="_blank" rel="noopener">https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra</a></li>
+          <li>Microsoft. (2026c, August 10). <em>What is Microsoft Defender for Cloud?</em> Microsoft Learn. <a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction" target="_blank" rel="noopener">https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction</a></li>
+          <li>Microsoft. (2026d, September 23). <em>About Site Recovery</em>. Microsoft Learn. <a href="https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-overview" target="_blank" rel="noopener">https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-overview</a></li>
+          <li>National Institute of Standards and Technology. (2024). <em>The NIST Cybersecurity Framework (CSF) 2.0</em> (NIST CSWP 29). <a href="https://doi.org/10.6028/NIST.CSWP.29" target="_blank" rel="noopener">https://doi.org/10.6028/NIST.CSWP.29</a></li>
+          <li>Rose, S., Borchert, O., Mitchell, S., &amp; Connelly, S. (2020). <em>Zero trust architecture</em> (NIST Special Publication 800-207). National Institute of Standards and Technology. <a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener">https://doi.org/10.6028/NIST.SP.800-207</a></li>
+          <li>U.S. Department of Health and Human Services, Office for Civil Rights. (2022, December 23). <em>Guidance on HIPAA &amp; cloud computing</em>. <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html" target="_blank" rel="noopener">https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html</a></li>
+          <li>U.S. Department of Health and Human Services, Office for Civil Rights. (2026, November 16). <em>The Security Rule</em>. <a href="https://www.hhs.gov/hipaa/for-professionals/security/index.html" target="_blank" rel="noopener">https://www.hhs.gov/hipaa/for-professionals/security/index.html</a></li>
+          <li>U.S. Department of Health and Human Services, Office for Civil Rights. (n.d.). <em>Guidance on risk analysis</em>. <a href="https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html" target="_blank" rel="noopener">https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html</a></li>
+          <li>Wright, A., &amp; Snowdon, A. (2026, March 10). <em>Global progress toward digital transformation in the post-pandemic era</em> [Conference session]. HIMSS26 Global Health Conference &amp; Exhibition, Las Vegas, NV, United States. <a href="https://app.himssconference.com/event/himss-2026/planning/UGxhbm5pbmdfMzMwMzYxOA==" target="_blank" rel="noopener">https://app.himssconference.com/event/himss-2026/planning/UGxhbm5pbmdfMzMwMzYxOA==</a></li>
+      </ol>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <div class="section-head"><span class="eyebrow">◆ Keep reading</span><h2>Related articles</h2></div>
+    <div class="blog-grid blog-grid--related">
+      <a class="blog-card" href="/blog/healthcare-digital-transformation/">
+        <div class="blog-card-img" style="background-image:url('/assets/blog/healthcare-digital-transformation/transformation-hero.webp')"></div>
+        <div class="blog-card-body">
+          <span class="blog-card-tag">Leadership</span>
+          <h3>Healthcare Digital Transformation: Why So Many Initiatives Fall Short and How Leaders Can Get Them Right</h3>
+          <p>Why healthcare technology investments stall after go-live, the four areas worth focusing on, and a seven-step roadmap that starts with the problem, not the platform.</p>
+          <div class="blog-card-meta">December 2026 · 9 min read</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/healthcare-analytics-and-ai/">
+        <div class="blog-card-img" style="background-image:url('/assets/blog/healthcare-analytics-and-ai/analytics-hero.webp')"></div>
+        <div class="blog-card-body">
+          <span class="blog-card-tag">AI</span>
+          <h3>Healthcare Analytics and AI: Turning Clinical Data Into Better Patient Outcomes</h3>
+          <p>Most health systems don&#x27;t lack data. They lack visibility. How analytics and AI help leaders spot risk sooner, cut friction and act before problems grow.</p>
+          <div class="blog-card-meta">November 2026 · 12 min read</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/healthcare-managed-security-services/">
+        <div class="blog-card-img" style="background-image:url('/assets/blog/healthcare-managed-security-services/mss-hero.webp')"></div>
+        <div class="blog-card-body">
+          <span class="blog-card-tag">Security</span>
+          <h3>Healthcare Managed Security Services: Why More Healthcare Organizations Are Turning to Security Experts</h3>
+          <p>What managed security services include, what a SOC actually watches for, how they support HIPAA compliance, and how to choose the right partner.</p>
+          <div class="blog-card-meta">November 2026 · 7 min read</div>
+        </div>
+      </a>
+    </div>
+  </div></section>
+
+  <section class="convert" style="padding-bottom:var(--space)"><div class="wrap center">
+    <h2 style="font-size:clamp(28px,4vw,42px)">Ready to rethink your healthcare cloud strategy?</h2>
+    <p class="muted" style="margin:14px auto 28px;max-width:60ch"><strong>Speak with an ITSN advisor.</strong> Whether you&#x27;re approaching another infrastructure refresh, comparing cloud platforms, or questioning whether your current environment can support your organization&#x27;s next phase of growth, start with one question: if we were building this today, would we build it this way? Talk with ITSN about your priorities, your current environment and where cloud, hybrid infrastructure and security would make the biggest difference.</p>
+    <a class="btn btn--primary" href="/contact/">Speak With an ITSN Advisor</a>
+  </div></section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img class="brand-logo" src="../../assets/logos/svg/itsn-logo-linear-white.svg" alt="IT Security Now" width="792" height="151">
+        </a>
+        <p>Simplify IT. Reduce risk. Deliver better experiences — with a zero-risk partnership built for healthcare, health tech, and manufacturing.</p>
+        <p class="footer-contact">Tampa, FL · <a href="tel:+17472226157">(747) 222-6157</a> · <a href="mailto:info@itsecuritynow.com">info@itsecuritynow.com</a></p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="/staff-augmentation/">Staff Augmentation</a></li>
+          <li><a href="/security/">Security Service</a></li>
+          <li><a href="/hipaa-risk-assessment/">HIPAA Risk Assessment</a></li>
+          <li><a href="/healthcare-managed-security-services/">Managed Security</a></li>
+          <li><a href="/voice-data/">Voice &amp; Data</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="https://www.linkedin.com/company/it-security-now/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="/contact/">Start Assessment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 IT Security Now, LLC. All rights reserved. By using this website, you agree to our <a href="/privacy/">Privacy Policy</a>.</span>
+      <span>Zero-risk · Shared success · Vendor-neutral</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../script.js?v=20261203"></script>
+</body>
+</html>
