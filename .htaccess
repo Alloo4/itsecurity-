@@ -1,7 +1,15 @@
 # itsecuritynow.com — send www to the main domain (one address for Google)
 RewriteEngine On
+
 RewriteCond %{HTTP_HOST} ^www\.itsecuritynow\.com$ [NC]
 RewriteRule ^ https://itsecuritynow.com%{REQUEST_URI} [L,R=301]
+
+# One address per page: /about/index.html -> /about/ (only for addresses typed or linked that way)
+RewriteCond %{THE_REQUEST} \s/(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+
+# Browsers ask for /favicon.ico; send them to the site icon
+RewriteRule ^favicon\.ico$ /assets/logos/png/itsn-icon-square-teal-bg.png [R=301,L]
 
 # Old website's addresses that Google still shows -> closest current page
 RewriteRule ^security-validation/?$ /security/ [L,R=301]
