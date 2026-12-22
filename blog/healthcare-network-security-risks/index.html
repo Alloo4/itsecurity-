@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthcare Network Security Risks: The Gaps Nobody Owns</title>
+<meta name="description" content="The healthcare network security risks leaders miss sit between teams: unowned connections, devices, vendors and AI. What to ask, measure and fix first.">
+<meta name="author" content="Dan Drees">
+<link rel="canonical" href="https://itsecuritynow.com/blog/healthcare-network-security-risks/">
+<meta name="theme-color" content="#0a1526">
+<meta name="google-site-verification" content="ad7PQXWMNEEGkjTGOML4ZclIOk3AJ6ymcZn1l1d2bYY">
+<meta name="google-site-verification" content="79mfcSNkLrEv2N64Ms3ijmbt0zzdlX3jOVIeYQbFWq4">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="IT Security Now (ITSN)">
+<meta property="og:title" content="Healthcare Network Security Risks: The Hidden Gaps Nobody Owns">
+<meta property="og:description" content="The healthcare network security risks leaders miss sit between teams: unowned connections, devices, vendors and AI. What to ask, measure and fix first.">
+<meta property="og:url" content="https://itsecuritynow.com/blog/healthcare-network-security-risks/">
+<meta property="og:image" content="https://itsecuritynow.com/assets/blog/healthcare-network-security-risks/network-risks-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:modified_time" content="2026-12-29">
+<meta property="article:section" content="Security">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Healthcare Network Security Risks: The Hidden Gaps Nobody Owns">
+<meta name="twitter:description" content="The healthcare network security risks leaders miss sit between teams: unowned connections, devices, vendors and AI. What to ask, measure and fix first.">
+<meta name="twitter:image" content="https://itsecuritynow.com/assets/blog/healthcare-network-security-risks/network-risks-og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional"></noscript>
+<link rel="stylesheet" href="../../styles.css?v=20261222">
+<link rel="icon" type="image/svg+xml" href="../../assets/logos/svg/itsn-icon-teal.svg">
+<link rel="apple-touch-icon" href="../../assets/logos/png/itsn-icon-square-teal-bg.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Healthcare Network Security Risks: The Hidden Gaps Nobody Owns",
+  "description": "The healthcare network security risks leaders miss sit between teams: unowned connections, devices, vendors and AI. What to ask, measure and fix first.",
+  "image": "https://itsecuritynow.com/assets/blog/healthcare-network-security-risks/network-risks-og.jpg",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "@id": "https://itsecuritynow.com/authors/dan-drees/#person",
+    "name": "Dan Drees",
+    "jobTitle": "Founder",
+    "url": "https://itsecuritynow.com/authors/dan-drees/",
+    "sameAs": "https://www.linkedin.com/in/dandrees/",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "IT Security Now (ITSN)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "IT Security Now (ITSN)"
+  },
+  "mainEntityOfPage": "https://itsecuritynow.com/blog/healthcare-network-security-risks/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are the biggest healthcare network security risks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common ones include flat or poorly segmented networks, medical devices missing from the inventory, persistent vendor access, untested recovery plans, and AI tools with excessive permissions. Many share one cause: no single team owns the risk where systems connect."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is network segmentation important in healthcare?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Segmentation separates systems into controlled zones, restricting unnecessary communication and limiting an attacker's ability to move between systems after an initial compromise. It also gives response teams the option to isolate one area instead of shutting down everything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does AI affect healthcare network security?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI can improve threat detection and alert prioritization. AI applications and agents also introduce new data flows, identities, integrations and dependencies that need governance, limited permissions and monitoring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is responsible for medical device security in a hospital?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's shared. FDA guidance describes device cybersecurity as a shared responsibility that includes manufacturers and healthcare facilities. Inside the organization, IT, cybersecurity, clinical engineering and procurement each hold part of it, so one leader should be accountable for the whole."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can healthcare leaders measure network security effectiveness?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Track device visibility, segmentation coverage, detection and containment times, vendor access reviews, recovery times achieved in real tests, and the share of AI applications assessed for risk. Look for steady improvement rather than perfect numbers."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://itsecuritynow.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://itsecuritynow.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Healthcare Network Security Risks: The Hidden Gaps Nobody Owns",
+      "item": "https://itsecuritynow.com/blog/healthcare-network-security-risks/"
+    }
+  ]
+}
+</script>
+<!-- Google Analytics (GA4). Only counts visits on the live domain, not the Vercel preview or local testing. -->
+<script>if(!/(^|\.)itsecuritynow\.com$/.test(location.hostname))window['ga-disable-G-4NRDP2X7Q0']=true;</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4NRDP2X7Q0"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-4NRDP2X7Q0');
+</script>
+<style>
+.page-hero--network-risks::before{background-image:
+    radial-gradient(560px 300px at 50% -10%,rgba(73,163,199,.24),transparent 70%),
+    linear-gradient(180deg,rgba(10,21,38,.60) 0%,rgba(10,21,38,.90) 62%,var(--bg) 100%),
+    url("/assets/blog/healthcare-network-security-risks/network-risks-hero.webp")}
+.article-callout .callout-title{color:var(--text);margin-bottom:8px}
+.article-callout > :last-child{margin-bottom:0}
+.article-callout ul{margin-bottom:0}
+</style>
+</head>
+
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="IT Security Now home">
+      <img class="brand-logo" src="../../assets/logos/svg/itsn-logo-linear-teal.svg" alt="IT Security Now" width="792" height="151">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <div class="nav-dd">
+        <button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="servicesMenu">Services<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-dd-panel" id="servicesMenu">
+          <a class="nav-dd-item" href="/staff-augmentation/"><strong>Staff Augmentation</strong><span>Vetted IT, cloud and security specialists on your team</span></a>
+          <a class="nav-dd-item" href="/security/"><strong>Security</strong><span>Cybersecurity and HIPAA compliance for regulated environments</span></a>
+          <a class="nav-dd-sub" href="/hipaa-risk-assessment/">HIPAA Risk Assessment</a>
+          <a class="nav-dd-sub" href="/healthcare-managed-security-services/">Managed Security</a>
+          <a class="nav-dd-item" href="/voice-data/"><strong>Voice &amp; Data</strong><span>Network, voice and patient-engagement connectivity</span></a>
+        </div>
+      </div>
+      <a href="/about/">About</a>
+      <a href="/blog/" class="active" aria-current="page">Blog</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn btn--primary nav-cta" href="/contact/">Start Assessment</a>
+    </nav>
+
+    <div class="header-cta">
+      <a class="btn btn--primary btn--sm" href="/contact/">Start Assessment</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero page-hero--network-risks"><div class="wrap">
+    <span class="eyebrow">◆ Security</span>
+    <h1 style="max-width:24ch;text-wrap:balance">Healthcare Network Security Risks: The Hidden Gaps Nobody Owns</h1>
+    <div class="article-meta"><span>By <a href="/authors/dan-drees/">Dan Drees</a></span><span>December 2026</span><span>13 min read</span></div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <div class="article-body">
+      <a class="back-link" href="/blog/">&larr; Back to all articles</a>
+
+      <h2>The network is invisible. Until it isn't.</h2>
+<p>Walk into a hospital on a Tuesday morning. Physicians are reviewing patient records. Nurses are administering medications. Imaging is processing scans, patients are checking in, and administrators are coordinating the hundreds of activities required to keep everything running.</p>
+<p>Behind nearly every interaction is something most people rarely think about: the network. It connects clinicians to electronic health records (EHRs), medical devices to monitoring systems, and applications to the cloud. When everything works, nobody gives it much thought. When it doesn't, everyone becomes very interested in networking. Usually all at once.</p>
+<p><strong>Quick answer:</strong> The healthcare network security risks that are easiest to miss sit between teams rather than inside one: connections nobody owns, medical devices nobody has inventoried, vendor access nobody has reviewed, recovery plans nobody has tested, and AI tools with more access than they need. Each one needs a named owner, a limit on what it can reach, and a measure leadership sees regularly.</p>
+<p><strong>Our view:</strong> many organizations still treat network security as an IT responsibility, and that's a mistake. A network disruption can affect clinical workflows, medication administration, diagnostics, scheduling and communication between care teams. The network is one of healthcare's most critical operational dependencies, so its risks belong in executive discussions.</p>
+      <h2>Healthcare has a dependency problem</h2>
+<p>Healthcare organizations have spent years investing in technology to improve clinical outcomes and efficiency: EHRs, connected medical devices, telehealth, cloud applications and AI-powered clinical tools. Each one adds a valuable capability. It also adds another dependency on secure, reliable connectivity.</p>
+<p>The challenge isn't that healthcare has adopted too much technology. It's that many organizations haven't fully reconsidered the infrastructure supporting it. Networks designed for yesterday's clinical environment now carry far more complex and interconnected operations. And adding another firewall isn't necessarily the answer.</p>
+      <h2>The question isn't only whether attackers get in</h2>
+<div class="article-callout">
+<p class="callout-title"><strong>What Verizon found in healthcare</strong></p>
+<p>In the healthcare section of its <a href="https://www.verizon.com/business/resources/infographics/2026-dbir-healthcare-snapshot.pdf" target="_blank" rel="noopener">2026 Data Breach Investigations Report</a>, covering 1,438 confirmed healthcare breaches:</p>
+<ul>
+<li>System intrusion, the pattern Verizon says is largely driven by ransomware, was healthcare's most common breach pattern for the second year in a row.</li>
+<li>A third party was involved in 32% of breaches.</li>
+<li>Exploited vulnerabilities (20%) were a more common way in than phishing (14%) or credential abuse (11%).</li>
+</ul>
+</div>
+<p>System intrusion matters to operations because these are typically multi-step attacks. An intruder who gets a foothold looks for the next system, and the next. For a hospital, the consequences can extend beyond exposed information to interrupted care.</p>
+<p>So the question isn't simply whether attackers can gain access. It's what they can reach once they're inside.</p>
+      <h2>The most dangerous network risk may be the one nobody owns</h2>
+<p>One of healthcare's most persistent security challenges is fragmented responsibility. IT manages the network. Cybersecurity monitors threats. Clinical engineering oversees medical devices. Vendors support applications. Each team owns part of the environment. But who owns the risk created when those systems connect?</p>
+<p>Consider a medical device that communicates with a clinical application. Clinical engineering understands the device. IT understands the network. The vendor understands the application. Security understands the potential exposure. Each team may be doing its job exceptionally well, and still nobody may see the whole risk created by the connection between them.</p>
+<p><strong>Our view:</strong> that's not a technology failure. It's a governance failure. And governance failures have a remarkable ability to stay invisible until something goes wrong.</p>
+<p>A functioning network isn't necessarily a secure one. Applications may be available, devices may be communicating and clinicians may be working without interruption. Meanwhile, the environment may contain excessive permissions, poorly segmented systems, unmanaged devices or vendor connections that haven't been reviewed in years. The absence of an incident is not evidence of security. It's evidence that nothing sufficiently disruptive has happened yet. Not exactly a reassuring risk management strategy.</p>
+      <h2>Contain the risk without disrupting care</h2>
+<p>Healthcare networks were often designed to make communication easy: connect systems, enable access, keep applications available. That worked reasonably well when environments were smaller. Today, unrestricted connectivity creates real exposure. Three questions make the point:</p>
+<ul>
+<li>If an attacker compromises a workstation, should it have a pathway to critical clinical systems?</li>
+<li>Should guest Wi-Fi be able to communicate with medical devices?</li>
+<li>Should third-party vendors have broad access across the organization?</li>
+</ul>
+<p>The answers should be obvious. Yet many healthcare environments still allow more connectivity than their operations require.</p>
+      <h3>Segmentation limits how far a problem travels</h3>
+<p>Network segmentation divides infrastructure into controlled zones: clinical applications, EHR systems, medical devices, administrative workstations, guest Wi-Fi, vendor-managed systems and cloud workloads. Necessary clinical traffic gets through. Everything else doesn't. That limits lateral movement, where an attacker uses one compromised system to reach others.</p>
+<p>It has to be designed carefully. Blocking the wrong connection can interrupt a clinical workflow just as effectively as a cyberattack. That's why segmentation needs IT, cybersecurity, clinical engineering and application owners in the same room. The goal isn't the most restrictive network possible. It's the most secure network that still lets healthcare function. For the how-to, see our seven <a href="/blog/healthcare-network-security-best-practices/">healthcare network security best practices</a>.</p>
+      <h3>Zero trust extends the same idea</h3>
+<p>Under <a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener">NIST's zero trust architecture</a>, nobody is trusted simply because of where they are on the network. Access depends on identity, device, permissions and context. A physician may need the EHR; that doesn't mean the same account should reach infrastructure management systems. A vendor may need access to one medical device; that doesn't justify access to everything around it.</p>
+<p>The U.S. Department of Health and Human Services (HHS) points in a similar direction. Its voluntary <a href="https://hhscyber.hhs.gov/cybersecurity-performance-goals.html" target="_blank" rel="noopener">Cybersecurity Performance Goals</a> for healthcare list multifactor authentication, separate privileged accounts and vendor security requirements as essential goals, with asset inventory and network segmentation among the enhanced ones.</p>
+<p><strong>Our view:</strong> zero trust isn't another product to purchase. It's an approach to removing trust nobody meant to grant. And unlike some cybersecurity marketing claims, it doesn't arrive fully implemented because someone bought a license.</p>
+      <h2>You can't secure medical devices you can't see</h2>
+<p>Infusion pumps, patient monitors, imaging equipment, diagnostic systems and laboratory devices were often designed for clinical function first. Some can't be patched easily. Others rely on legacy operating systems. Many need continuous connectivity to clinical applications or vendor-managed systems. Healthcare organizations have to protect them without disrupting the care they support.</p>
+<p>The first challenge is visibility: which devices are connected, what they communicate with, who manages them, and what happens if they lose connectivity. That sounds straightforward. In practice, a device may have been installed years ago, the vendor relationship may have changed, and the documentation may be incomplete. Discovering devices during a security incident is a particularly unpleasant way to update an asset inventory.</p>
+<p>In February 2026, the U.S. Food and Drug Administration (FDA) issued <a href="https://www.fda.gov/media/119933/download" target="_blank" rel="noopener">updated final guidance on cybersecurity in medical devices</a>. It asks manufacturers to manage security risk across the total product lifecycle, including vulnerability management, security architecture and documentation. The guidance is written for manufacturers, but it also describes device cybersecurity as "a shared responsibility", and it names healthcare facilities among those who share it.</p>
+<p>For executives, the implication is clear. Medical device security can't be managed by IT alone. It needs clinical engineering, security, procurement, manufacturers and clinical leadership, because it's ultimately a patient safety responsibility.</p>
+      <h2>Outsourcing support doesn't outsource risk</h2>
+<p>EHR vendors, device manufacturers, cloud providers, managed service providers and application support teams all need some level of access. Those relationships are essential. They're also additional pathways into the environment, and Verizon's third-party figure above shows why they deserve attention.</p>
+<p>One common convenience is granting persistent access because it's easier than managing individual requests. It's understandable. Nobody wants to interrupt clinical operations because a vendor can't connect. But leaders should be able to get a straight answer to six questions:</p>
+<ul>
+<li>Which vendors have remote access today?</li>
+<li>Is multifactor authentication enforced for all of them?</li>
+<li>Is each vendor limited to the systems it supports?</li>
+<li>How are vendor sessions monitored?</li>
+<li>How quickly are unused accounts disabled?</li>
+<li>How often is vendor access reviewed, and by whom?</li>
+</ul>
+<p>A vendor's audit report can help you judge its controls, as our guide to <a href="/blog/soc-2-vs-hipaa-compliance/">SOC 2 vs HIPAA compliance</a> explains. It doesn't limit what that vendor can reach on your network. Outsourcing technology support does not outsource accountability, and "the vendor needed access" is not a particularly compelling explanation after a security incident.</p>
+      <h2>Resilience matters as much as prevention</h2>
+<p>Most cybersecurity discussions focus on preventing attacks. But network equipment fails, internet providers have outages, fiber gets cut and cloud services go down. Sometimes the most disruptive event isn't an attacker. It's a routine maintenance window that becomes considerably less routine than anyone anticipated.</p>
+<div class="article-callout">
+<p class="callout-title"><strong>Outages are expensive, and the network is often involved</strong></p>
+<p>Uptime Institute's <a href="https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf" target="_blank" rel="noopener">Annual Outage Analysis 2026</a> found that networking is the most frequently reported cause of IT service disruptions. Configuration and change management failure was the leading cause of those network outages, cited by 41% of respondents to its 2026 resiliency survey. In its 2025 annual survey, 57% of respondents said their most recent major outage cost more than $100,000, and one in five said their most recent impactful outage cost more than $1 million.</p>
+<p>These are cross-industry data center and IT figures, not healthcare estimates.</p>
+</div>
+<p>In a hospital, a prolonged outage can disrupt EHR access, medication workflows, diagnostics, scheduling and clinical communication. The consequences aren't only financial. They can affect care.</p>
+<p>A resilient network needs redundant connectivity, high-availability infrastructure, documented recovery procedures and tested failover. Redundancy alone isn't enough. Two internet connections may share the same physical route. Backup systems may depend on the same power source. A recovery procedure may never have been tried. Until you've failed over on purpose, you're assuming it works, and the middle of an outage is a poor time to check an assumption. Our article on <a href="/blog/healthcare-cloud-services/">healthcare cloud services</a> covers setting recovery targets with clinical leaders.</p>
+      <h2>AI is changing both sides of network security</h2>
+<p>On the defensive side, AI-powered security tools can help analyze network activity, spot unusual behavior, correlate events and prioritize threats. That's valuable where thousands of devices, applications and users generate enormous volumes of activity. Security teams don't need another thousand alerts. They need to know which five actually matter.</p>
+<p>AI also expands the attack surface. Every new clinical application, automation platform or analytics tool brings new connections, data flows and dependencies. Before approving one, ask:</p>
+<ul>
+<li>What patient or clinical data does it access, and where is that data processed and stored?</li>
+<li>Which systems does it connect to?</li>
+<li>How are users and AI agents authenticated, and what are they allowed to do?</li>
+<li>How would we notice suspicious activity?</li>
+</ul>
+<p>These questions matter more as AI agents begin working across several applications. An agent with excessive permissions creates risks similar to an overprivileged user account, except the agent may operate considerably faster. Which is wonderful when it's doing the right thing. Less wonderful when it isn't.</p>
+<p>In June 2026, the Health Sector Coordinating Council (HSCC) published its <a href="https://healthsectorcouncil.org/ai-cyber-governance/" target="_blank" rel="noopener">Health Industry AI Cybersecurity Governance Framework Implementation Guide</a>. It addresses data poisoning, model drift and adversarial attacks across traditional machine learning, generative AI and agentic AI. The <a href="https://healthsectorcouncil.org/wp-content/uploads/2026/05/AI-Cyber-Governance-Framework-Implementation-Guide.pdf" target="_blank" rel="noopener">full guide</a> calls for a comprehensive inventory of AI systems, least-privilege credentials for them, and human authorization before an agent takes a consequential action.</p>
+<p><strong>Our view:</strong> AI can help you find a threat faster. Segmentation can help keep that threat from becoming an organization-wide incident. Healthcare organizations need both.</p>
+      <h2>What healthcare leaders should measure</h2>
+<p>Executives often judge network security through HIPAA compliance, security assessments and technical reports. Those are important, but compliance and resilience aren't interchangeable. An organization can maintain policies, complete assessments and document safeguards while still carrying significant operational risk. Ask for reporting that connects security to clinical and business outcomes:</p>
+<div class="article-table-wrap"><table class="article-table">
+<thead><tr><th scope="col">Executive priority</th><th scope="col">Meaningful measure</th></tr></thead>
+<tbody>
+<tr>
+<th scope="row">Medical device visibility</th>
+<td>Percentage of connected devices inventoried and classified</td>
+</tr>
+<tr>
+<th scope="row">Network segmentation</th>
+<td>Percentage of critical systems protected by validated segmentation controls</td>
+</tr>
+<tr>
+<th scope="row">Threat detection</th>
+<td>Time required to identify and investigate significant threats</td>
+</tr>
+<tr>
+<th scope="row">Incident response</th>
+<td>Time required to contain confirmed incidents</td>
+</tr>
+<tr>
+<th scope="row">Vendor access</th>
+<td>Percentage of third-party accounts reviewed and appropriately restricted</td>
+</tr>
+<tr>
+<th scope="row">Resilience</th>
+<td>Recovery time achieved during actual tests</td>
+</tr>
+<tr>
+<th scope="row">AI governance</th>
+<td>Percentage of AI applications assessed for access and integration risks</td>
+</tr>
+</tbody>
+</table></div>
+<p>Numbers alone aren't enough. Leaders should also expect clear answers to five questions:</p>
+<ol>
+<li><strong>Do we know what's connected to our network?</strong> That includes medical devices, vendor-managed systems, cloud connections and AI applications.</li>
+<li><strong>Could a compromised workstation reach critical clinical systems?</strong> If so, leadership should understand why that access is necessary and how the risk is controlled.</li>
+<li><strong>Can we detect and contain threats before they become major incidents?</strong> Monitoring needs experienced people, documented response procedures and clear accountability. Our guide to <a href="/blog/healthcare-managed-security-services/">what a healthcare SOC monitors</a> explains what that takes.</li>
+<li><strong>How quickly could we recover from a significant network disruption?</strong> Recovery objectives should reflect clinical requirements and be proven through testing.</li>
+<li><strong>Are AI initiatives introducing risks we haven't evaluated?</strong> Assess data access, identity permissions, integrations and operational dependencies.</li>
+</ol>
+<p>These aren't simply technical questions. They're questions about patient safety, operational continuity and enterprise risk. A dashboard full of alerts isn't a security strategy. It's a dashboard full of alerts.</p>
+      <h2>Where to start: closing the ownership gaps</h2>
+<ol>
+<li><strong>Name an owner for the connections.</strong> Give one executive accountability for the risk between systems, with IT, security, clinical engineering and procurement reporting into it.</li>
+<li><strong>Trace one critical workflow end to end.</strong> Pick something patient care depends on, such as medication administration. List every device, application, vendor and network link it touches, and who owns each.</li>
+<li><strong>Build the inventory from there.</strong> Record what each device talks to, who supports it and what happens if it goes offline.</li>
+<li><strong>Review vendor access.</strong> Disable what isn't used, require multifactor authentication and limit each vendor to what it supports.</li>
+<li><strong>Agree on isolation zones with clinical leaders.</strong> Decide what can be cut off, what stops when it is, and who can make that call.</li>
+<li><strong>Test one failover and one restore.</strong> Do both in an approved window, with downtime procedures ready, and record how long they took.</li>
+<li><strong>Put AI through the same door.</strong> No AI tool or agent goes live until its data, connections and permissions have been reviewed.</li>
+</ol>
+      <h2>What this means for IT leaders</h2>
+<ul>
+<li><strong>Bring the gap, not just the alert.</strong> Executives can act on "nobody owns the connection between these two systems" faster than on a vulnerability count.</li>
+<li><strong>Treat change as a risk.</strong> With configuration and change management failure the leading cause of network outages in Uptime's research, a peer review and a rollback plan are resilience controls, not paperwork.</li>
+<li><strong>Make the network part of your risk analysis.</strong> HHS <a href="https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html" target="_blank" rel="noopener">guidance on risk analysis</a> says the process should be ongoing and updated as technology changes. New devices, vendor connections and AI tools all qualify. Our <a href="/hipaa-risk-assessment/">HIPAA risk assessment</a> page explains what a review covers.</li>
+<li><strong>Give every agent and integration its own identity.</strong> HSCC's guide says AI systems shouldn't run under shared human accounts. Separate credentials make access easier to limit and activity easier to trace.</li>
+</ul>
+      <h2>Where ITSN fits</h2>
+<p>ITSN works with healthcare and health-tech organizations as a vendor-neutral partner. Our <a href="/security/">security practice</a> covers security assessments and gap analysis, zero-trust and network security, identity and access management, continuous monitoring and threat detection, and incident response planning. Our <a href="/voice-data/">Voice &amp; Data practice</a> designs and optimizes the networks those controls run on. When internal teams need more capacity, our <a href="/staff-augmentation/">staff augmentation team</a> provides network and security specialists who work inside your processes.</p>
+      <h2>A secure network is one that lets healthcare keep working</h2>
+<p>Let's return to that Tuesday morning: the waiting room, the nurses' station, the imaging department, the physicians reviewing records. Everything depends on systems communicating reliably and securely. Most people won't think about the network that day, and that's exactly how it should be.</p>
+<p>Healthcare leaders need to think about it, because the objective isn't simply preventing unauthorized access. It's protecting the organization's ability to deliver care. The organizations best prepared for that won't necessarily have the most sophisticated networks. They'll have networks designed to limit disruption, protect critical systems and support clinical operations when conditions are far from ideal.</p>
+<p>The real test of network security isn't how well everything works on a normal Tuesday. It's what happens when Tuesday stops being normal. And nobody wants to discover the answer while the waiting room is full.</p>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>What are the biggest healthcare network security risks?<span class="pm"></span></summary><p>Common ones include flat or poorly segmented networks, medical devices missing from the inventory, persistent vendor access, untested recovery plans, and AI tools with excessive permissions. Many share one cause: no single team owns the risk where systems connect.</p></details>
+        <details><summary>Why is network segmentation important in healthcare?<span class="pm"></span></summary><p>Segmentation separates systems into controlled zones, restricting unnecessary communication and limiting an attacker's ability to move between systems after an initial compromise. It also gives response teams the option to isolate one area instead of shutting down everything.</p></details>
+        <details><summary>How does AI affect healthcare network security?<span class="pm"></span></summary><p>AI can improve threat detection and alert prioritization. AI applications and agents also introduce new data flows, identities, integrations and dependencies that need governance, limited permissions and monitoring.</p></details>
+        <details><summary>Who is responsible for medical device security in a hospital?<span class="pm"></span></summary><p>It's shared. FDA guidance describes device cybersecurity as a shared responsibility that includes manufacturers and healthcare facilities. Inside the organization, IT, cybersecurity, clinical engineering and procurement each hold part of it, so one leader should be accountable for the whole.</p></details>
+        <details><summary>How can healthcare leaders measure network security effectiveness?<span class="pm"></span></summary><p>Track device visibility, segmentation coverage, detection and containment times, vendor access reviews, recovery times achieved in real tests, and the share of AI applications assessed for risk. Look for steady improvement rather than perfect numbers.</p></details>
+      </div>
+
+      <div class="article-callout article-disclaimer"><strong>Disclaimer:</strong> This article is for general information only. It is not legal, regulatory, compliance or professional advice, and reading it does not create a client relationship with ITSN. Figures and events are reported as published by the sources listed below on their stated dates and may since have changed; check the original source before relying on them. Companies and organizations are named only to describe publicly reported events, and no wrongdoing is implied. SOC 2® is a registered trademark of the AICPA. ITSN is not affiliated with the AICPA, FDA, HHS, the Health Sector Coordinating Council, NIST, Uptime Institute or Verizon.</div>
+
+      <h2 id="references">References</h2>
+      <p class="refs-note">Sources are linked where they are cited in the article. Statistics are attributed to the original publisher wherever one exists; where a figure is only available through a news report, that report is cited.</p>
+      <ol class="article-refs">
+          <li>Donnellan, D., Lawrence, A., &amp; Weinschenk, R. (2026, May). <em>Annual outage analysis 2026: The causes and impacts of IT and data center outages</em> (UII Keynote Report 201). Uptime Institute. <a href="https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf" target="_blank" rel="noopener">https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/2026.AnnualOutageAnalysis.pdf</a></li>
+          <li>Health Sector Coordinating Council Cybersecurity Working Group. (2026a, June 1). <em>Health industry AI cybersecurity governance framework implementation guide</em> [Web page]. <a href="https://healthsectorcouncil.org/ai-cyber-governance/" target="_blank" rel="noopener">https://healthsectorcouncil.org/ai-cyber-governance/</a></li>
+          <li>Health Sector Coordinating Council Cybersecurity Working Group. (2026b, May). <em>Health industry AI cyber governance framework implementation guide</em> [PDF]. <a href="https://healthsectorcouncil.org/wp-content/uploads/2026/05/AI-Cyber-Governance-Framework-Implementation-Guide.pdf" target="_blank" rel="noopener">https://healthsectorcouncil.org/wp-content/uploads/2026/05/AI-Cyber-Governance-Framework-Implementation-Guide.pdf</a></li>
+          <li>Rose, S., Borchert, O., Mitchell, S., &amp; Connelly, S. (2020). <em>Zero trust architecture</em> (NIST Special Publication 800-207). National Institute of Standards and Technology. <a href="https://doi.org/10.6028/NIST.SP.800-207" target="_blank" rel="noopener">https://doi.org/10.6028/NIST.SP.800-207</a></li>
+          <li>U.S. Department of Health and Human Services. (n.d.). <em>Healthcare and Public Health cybersecurity performance goals</em>. <a href="https://hhscyber.hhs.gov/cybersecurity-performance-goals.html" target="_blank" rel="noopener">https://hhscyber.hhs.gov/cybersecurity-performance-goals.html</a></li>
+          <li>U.S. Department of Health and Human Services, Office for Civil Rights. (n.d.). <em>Guidance on risk analysis</em>. <a href="https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html" target="_blank" rel="noopener">https://www.hhs.gov/hipaa/for-professionals/security/guidance/guidance-risk-analysis/index.html</a></li>
+          <li>U.S. Food and Drug Administration. (2026, February 3). <em>Cybersecurity in medical devices: Quality management system considerations and content of premarket submissions</em>. <a href="https://www.fda.gov/media/119933/download" target="_blank" rel="noopener">https://www.fda.gov/media/119933/download</a></li>
+          <li>Verizon. (2026). <em>2026 Data Breach Investigations Report: Healthcare snapshot</em>. <a href="https://www.verizon.com/business/resources/infographics/2026-dbir-healthcare-snapshot.pdf" target="_blank" rel="noopener">https://www.verizon.com/business/resources/infographics/2026-dbir-healthcare-snapshot.pdf</a></li>
+      </ol>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <div class="section-head"><span class="eyebrow">◆ Keep reading</span><h2>Related articles</h2></div>
+    <div class="blog-grid blog-grid--related">
+      <a class="blog-card" href="/blog/healthcare-network-security-best-practices/">
+        <div class="blog-card-img" style="background-image:url('https://images.unsplash.com/photo-1766299892683-d50398e31823?fm=jpg&amp;q=70&amp;w=800&amp;auto=format&amp;fit=crop')"></div>
+        <div class="blog-card-body">
+          <span class="blog-card-tag">Security</span>
+          <h3>Healthcare Network Security Best Practices: Contain the Incident, Not the Hospital</h3>
+          <p>When an attacker gets in, a flat network forces hospitals to shut everything down. Seven steps to contain an incident to one zone instead.</p>
+          <div class="blog-card-meta">October 2026 · 8 min read</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/healthcare-managed-security-services/">
+        <div class="blog-card-img" style="background-image:url('/assets/blog/healthcare-managed-security-services/mss-hero.webp')"></div>
+        <div class="blog-card-body">
+          <span class="blog-card-tag">Security</span>
+          <h3>What a Healthcare SOC Monitors and How to Choose a Managed Security Partner</h3>
+          <p>What managed security services include, what a SOC actually watches for, how they support HIPAA compliance, and how to choose the right partner.</p>
+          <div class="blog-card-meta">November 2026 · 7 min read</div>
+        </div>
+      </a>
+      <a class="blog-card" href="/blog/healthcare-cloud-services/">
+        <div class="blog-card-img" style="background-image:url('/assets/blog/healthcare-cloud-services/cloud-hero.webp')"></div>
+        <div class="blog-card-body">
+          <span class="blog-card-tag">Cloud</span>
+          <h3>Healthcare Cloud Services: Why Healthcare Organizations Are Rethinking Infrastructure</h3>
+          <p>Why the next server refresh is a strategy decision: what the cloud changes for security, resilience, AI readiness and ROI, plus a seven-step roadmap.</p>
+          <div class="blog-card-meta">December 2026 · 17 min read</div>
+        </div>
+      </a>
+    </div>
+  </div></section>
+
+  <section class="convert" style="padding-bottom:var(--space)"><div class="wrap center">
+    <h2 style="font-size:clamp(28px,4vw,42px)">Who owns the connections in your network?</h2>
+    <p class="muted" style="margin:14px auto 28px;max-width:60ch"><strong>Start your IT security assessment.</strong> If you're not sure who owns the risk between your devices, vendors and clinical systems, that's a useful place to begin. Talk with ITSN about what's connected, what it can reach and which gaps to close first.</p>
+    <a class="btn btn--primary" href="/contact/">Start Your Assessment</a>
+  </div></section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img class="brand-logo" src="../../assets/logos/svg/itsn-logo-linear-white.svg" alt="IT Security Now" width="792" height="151">
+        </a>
+        <p>Simplify IT. Reduce risk. Deliver better experiences — with a zero-risk partnership built for healthcare, health tech, and manufacturing.</p>
+        <p class="footer-contact">Tampa, FL · <a href="tel:+17472226157">(747) 222-6157</a> · <a href="mailto:info@itsecuritynow.com">info@itsecuritynow.com</a></p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="/staff-augmentation/">Staff Augmentation</a></li>
+          <li><a href="/security/">Security Service</a></li>
+          <li><a href="/hipaa-risk-assessment/">HIPAA Risk Assessment</a></li>
+          <li><a href="/healthcare-managed-security-services/">Managed Security</a></li>
+          <li><a href="/voice-data/">Voice &amp; Data</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="https://www.linkedin.com/company/it-security-now/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="/contact/">Start Assessment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 IT Security Now, LLC. All rights reserved. By using this website, you agree to our <a href="/privacy/">Privacy Policy</a>.</span>
+      <span>Zero-risk · Shared success · Vendor-neutral</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../script.js?v=20261203"></script>
+</body>
+</html>
