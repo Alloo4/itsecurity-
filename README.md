@@ -47,6 +47,7 @@ Both forms (Home "Start Your Transformation" and the Contact page) send submissi
 
 - **Spam check:** both forms show a Cloudflare Turnstile widget (site key `0x4AAAAAAGQ41gwK6dD5k2Ru`, in `index.html` and `contact/index.html`). A visitor can't send until it passes. If Cloudflare's check fails to load or errors, the form still sends so no lead is lost. The widget's hostname list in Cloudflare must include `itsecuritynow.com` (and `itsecurity-five.vercel.app` to test the preview). The **secret key** must never go in this repository.
 - The form is activated. If the destination email ever changes, the new address must be activated once: submit the form, then click **Activate Form** in the email FormSubmit sends.
+- FormSubmit can be very slow (Dec 2026 test: about 90 seconds to accept a message). After 8 seconds the form tells the visitor to keep the page open; it gives up after 150 seconds. If sending fails, the form offers a ready-filled email link to info@itsecuritynow.com so the lead is not lost. Google Analytics events: `form_error` (with the reason) and `form_mailto_fallback`.
 - Each email's subject names the form it came from, and pressing Reply answers the visitor.
 - A hidden `_honey` field filters most spam bots.
 

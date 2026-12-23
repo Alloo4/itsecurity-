@@ -74,8 +74,12 @@ document.querySelectorAll('[data-form]').forEach(f=>{
     data.landing_page=LANDING.page;data.came_from=LANDING.from;
     btn.disabled=true;btn.textContent='Sending…';
     note.classList.remove('show','error');
+    // The form service can be slow (tested Dec 2026: up to ~90s). Tell people to wait instead of leaving.
+    const slow=setTimeout(()=>{note.textContent='Still sending — this can take up to a minute. Please keep this page open.';note.classList.add('show');},8000);
+    const ctrl=window.AbortController?new AbortController():null;
+    const stop=ctrl?setTimeout(()=>ctrl.abort(),150000):null;
     try{
-      const res=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+      const res=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:ctrl?ctrl.signal:undefined});
       const out=await res.json().catch(()=>({}));
       if(!res.ok||out.success===false||out.success==='false')throw new Error(out.message||res.status);
       note.textContent='Thanks — an ITSN expert will be in touch shortly.';
@@ -83,10 +87,17 @@ document.querySelectorAll('[data-form]').forEach(f=>{
       track('generate_lead',{form_name:f.dataset.form||'unknown',landing_page:LANDING.page,came_from:LANDING.from});
       f.reset();
     }catch(err){
-      note.textContent='Sorry, your message didn’t send. Please try again or email info@itsecuritynow.com.';
-      track('form_error',{form_name:f.dataset.form||'unknown'});
+      // Don't lose the lead: offer a ready-to-send email with what they typed.
+      const body=['name','email','phone','organization','company','message'].filter(k=>data[k]).map(k=>k[0].toUpperCase()+k.slice(1)+': '+data[k]).join('\n');
+      const mail='mailto:info@itsecuritynow.com?subject='+encodeURIComponent('Website enquiry: '+(f.dataset.form||'Contact'))+'&body='+encodeURIComponent(body);
+      note.textContent='Sorry, your message didn’t send. ';
+      const a=document.createElement('a');a.href=mail;a.textContent='Click here to email it to us instead';
+      a.addEventListener('click',()=>track('form_mailto_fallback',{form_name:f.dataset.form||'unknown'}));
+      note.append(a,' (your message is already filled in), or email info@itsecuritynow.com.');
+      track('form_error',{form_name:f.dataset.form||'unknown',error:String(err&&err.name==='AbortError'?'timeout':(err&&err.message)||'unknown').slice(0,90)});
       note.classList.add('show','error');
     }finally{
+      clearTimeout(slow);if(stop)clearTimeout(stop);
       tsReset(); // each check can be used once
       btn.disabled=false;btn.textContent=label;
     }
