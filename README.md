@@ -51,6 +51,13 @@ Both forms (Home "Start Your Transformation" and the Contact page) send submissi
 - Each email's subject names the form it came from, and pressing Reply answers the visitor.
 - A hidden `_honey` field filters most spam bots.
 
+## Free HIPAA checklist
+
+`hipaa-security-risk-checklist/` is a free, ungated checklist (31 yes-or-no checks, including AI tools). Visitors can tick boxes online (saved in their own browser only) or download the PDF at `assets/downloads/itsn-hipaa-security-risk-checklist.pdf`. Linked from the HIPAA Risk Assessment page and every page footer. Analytics event: `checklist_download`.
+
+- **The PDF is made from the web page.** If you change the checklist text, rebuild the PDF too: open the page in Chrome, press Ctrl+P, choose **Save as PDF**, turn on **Background graphics**, and save over the file above. The page has its own print layout, so the menu, footer and buttons are left out automatically.
+- The item count (31) appears in the page title, description, intro and JSON-LD. Update them if items are added or removed.
+
 ## Blog
 All articles are bylined to **Dan Drees** (Founder). His author page is `authors/dan-drees/index.html`; new articles need the same byline in the article header, the `author` meta tag and the BlogPosting data, and a card on the author page.
 

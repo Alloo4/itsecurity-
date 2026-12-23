@@ -27,7 +27,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=optional"></noscript>
-<link rel="stylesheet" href="../styles.css?v=20261223">
+<link rel="stylesheet" href="../styles.css?v=20261223b">
 <link rel="icon" type="image/svg+xml" href="../assets/logos/svg/itsn-icon-teal.svg">
 <link rel="apple-touch-icon" href="../assets/logos/png/itsn-icon-square-teal-bg.png">
 <script type="application/ld+json">
@@ -44,6 +44,7 @@
 {"@type":"Question","name":"What is a HIPAA security risk assessment?","acceptedAnswer":{"@type":"Answer","text":"A HIPAA security risk assessment, also called a security risk analysis, is the accurate and thorough review of risks to electronic protected health information (ePHI) that the HIPAA Security Rule requires. It identifies where ePHI is created, stored and sent, what threatens it, how well current safeguards hold up, and which risks to fix first."}},
 {"@type":"Question","name":"Who needs a HIPAA security risk assessment?","acceptedAnswer":{"@type":"Answer","text":"Every covered entity, such as hospitals, physician groups, clinics and health plans, and every business associate that creates, receives, maintains or transmits ePHI on their behalf, including health tech, billing, IT and cloud vendors. The requirement sits in the Security Rule's administrative safeguards at 45 CFR 164.308(a)(1)(ii)(A)."}},
 {"@type":"Question","name":"Why does a HIPAA risk analysis matter now?","acceptedAnswer":{"@type":"Answer","text":"Risk analysis is where regulators look first. HHS's Office for Civil Rights launched its Risk Analysis Initiative in October 2024 to enforce this requirement and had announced its 14th enforcement action under it by October 2026. Failure to conduct a risk analysis remains one of the most frequently cited violations. Proposed Security Rule amendments have moved to HHS's long-term agenda, with final action estimated for July 2027, and the current rule remains fully enforceable."}},
+{"@type":"Question","name":"Does a HIPAA risk assessment cover AI tools?","acceptedAnswer":{"@type":"Answer","text":"It should. HIPAA doesn't treat AI differently: if a tool creates, receives, stores or sends ePHI, it belongs in your risk analysis like any other system. That includes free chatbots staff may use, AI scribes and ambient listening tools, and AI features inside existing software. An AI vendor that handles ePHI for you is a business associate and needs a signed business associate agreement, and many free and consumer AI plans don't offer one."}},
 {"@type":"Question","name":"How often should we do a HIPAA security risk assessment?","acceptedAnswer":{"@type":"Answer","text":"The Security Rule does not set a fixed interval. It expects risk analysis to be ongoing and updated when your environment changes, such as a new EHR, a cloud migration, an acquisition, a new site or a security incident. Many organizations review it at least once a year so the risk register and remediation plan stay current."}},
 {"@type":"Question","name":"Is the free HHS SRA Tool enough?","acceptedAnswer":{"@type":"Answer","text":"The HHS Security Risk Assessment Tool is a good starting point for small practices. It walks you through questions, but it does not inspect your systems, test network segmentation or tell you which fixes reduce the most risk for your budget. An outside assessment adds technical validation and an independent, documented view."}},
 {"@type":"Question","name":"How is a risk assessment different from a SOC 2 audit or a penetration test?","acceptedAnswer":{"@type":"Answer","text":"A risk assessment covers every risk to ePHI across administrative, physical and technical safeguards, and it is what HIPAA requires. A penetration test attacks specific systems to prove whether a weakness can be exploited. A SOC 2 audit is an independent attestation that customers often ask vendors for. Many health tech companies need all three, and the risk assessment shows where to start."}}]}
@@ -117,6 +118,18 @@ gtag('config','G-4NRDP2X7Q0');
 <p>Risk analysis is where regulators look first. HHS's Office for Civil Rights launched its <a href="https://www.afslaw.com/perspectives/health-care-counsel-blog/ocrs-risk-analysis-initiative-lessons-recent-hipaa" target="_blank" rel="noopener">Risk Analysis Initiative</a> in October 2024 to enforce this requirement. By October 2026 it had announced its <a href="https://www.dwt.com/blogs/privacy--security-law-blog/2026/10/hipaa-group-health-plan-ransomware-settlements" target="_blank" rel="noopener">14th enforcement action</a> under it, and failure to conduct a risk analysis remains one of the most frequently cited violations.</p>
 <p>Proposed amendments to the Security Rule have moved to HHS's long-term agenda, with final action estimated for July 2027. Until then the <a href="https://clarkhill.com/news-events/news/hipaa-security-rule-update-delayed-until-2027/" target="_blank" rel="noopener">current rule remains fully enforceable</a>.</p>
 
+<h2>Does a HIPAA risk assessment cover AI tools?</h2>
+<p>It should. HIPAA doesn't treat AI differently: if a tool creates, receives, stores or sends ePHI, it belongs in your risk analysis like any other system. The problem is that most AI use starts outside IT. A physician tries an AI note-taker, or someone in billing pastes a claim into a free chatbot to help write a letter, and patient data has left your control without anyone recording it.</p>
+<p>An ITSN assessment looks at:</p>
+<ul>
+<li><strong>Which AI tools staff actually use</strong>, including free chatbots, browser extensions and AI features switched on inside software you already have.</li>
+<li><strong>Business associate agreements.</strong> An AI vendor that handles ePHI for you is a business associate and needs a signed BAA. Many free and consumer AI plans don't offer one.</li>
+<li><strong>AI scribes and ambient listening tools:</strong> where recordings and transcripts are stored, who can see them and when they are deleted.</li>
+<li><strong>What vendors do with your data</strong>, including whether they can use it to train their models.</li>
+<li><strong>Your AI use policy and training:</strong> what staff may and may not enter into an AI tool.</li>
+</ul>
+<p>Want to see where you stand first? Use our free <a href="/hipaa-security-risk-checklist/">HIPAA security risk checklist</a>. It includes a section on AI tools.</p>
+
 <h2>What you receive</h2>
 <ul>
 <li>A written risk analysis that documents scope, method and findings</li>
@@ -144,7 +157,7 @@ gtag('config','G-4NRDP2X7Q0');
 <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Physical safeguards: facilities, devices, media</span></div>
 <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Technical safeguards: MFA, logging, encryption</span></div>
 <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Network segmentation and medical device exposure</span></div>
-<div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Vendor and business associate risk</span></div>
+<div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Vendor, business associate and AI tool risk</span></div>
 <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Backup, ransomware recovery and incident response</span></div>
 <div class="cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg><span>Risk register scored by likelihood and impact</span></div>
 </div>
@@ -163,7 +176,7 @@ gtag('config','G-4NRDP2X7Q0');
 <section class="convert"><div class="wrap center">
 <h2 style="font-size:clamp(28px,4vw,42px)">Find your gaps before an auditor — or an attacker — does.</h2>
 <p class="muted" style="margin:14px 0 28px">Start with a free scoping call. Tell us your sites, systems and deadline.</p>
-<a class="btn btn--primary" href="/contact/">Book a Free Scoping Call</a>
+<div class="hero-cta" style="justify-content:center"><a class="btn btn--primary" href="/contact/">Book a Free Scoping Call</a><a class="btn btn--ghost" href="/hipaa-security-risk-checklist/">Get the Free Checklist</a></div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
@@ -173,6 +186,7 @@ gtag('config','G-4NRDP2X7Q0');
 <a href="/healthcare-managed-security-services/">Healthcare Managed Security Services →</a>
 <a href="/blog/healthcare-network-security-best-practices/">Healthcare Network Security Best Practices →</a>
 <a href="/blog/soc-2-vs-hipaa-compliance/">SOC 2 vs HIPAA Compliance →</a>
+<a href="/hipaa-security-risk-checklist/">Free HIPAA Security Risk Checklist →</a>
 </div>
 </div></section>
 
@@ -196,6 +210,7 @@ gtag('config','G-4NRDP2X7Q0');
           <li><a href="/staff-augmentation/">Staff Augmentation</a></li>
           <li><a href="/security/">Security Service</a></li>
           <li><a href="/hipaa-risk-assessment/">HIPAA Risk Assessment</a></li>
+          <li><a href="/hipaa-security-risk-checklist/">Free HIPAA Checklist</a></li>
           <li><a href="/healthcare-managed-security-services/">Managed Security</a></li>
           <li><a href="/voice-data/">Voice &amp; Data</a></li>
         </ul>

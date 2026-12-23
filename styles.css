@@ -572,3 +572,35 @@ img{max-width:100%}
 @media(max-width:400px){.btn{white-space:normal;text-align:center;max-width:100%}} /* long button labels wrap on small phones */
 .staff-box-title,.article-body .staff-box-title{font-size:20px;margin-top:0;margin-bottom:10px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- free HIPAA checklist (/hipaa-security-risk-checklist/) ---------- */
+.article-body ul.checklist{list-style:none;padding-left:0;gap:12px}
+.checklist label{display:flex;gap:14px;align-items:flex-start;cursor:pointer;color:var(--muted);font-size:17px;line-height:1.55}
+.checklist input{appearance:none;-webkit-appearance:none;flex:0 0 22px;width:22px;height:22px;margin-top:2px;border:2px solid var(--teal-light);border-radius:5px;background:transparent;cursor:pointer;display:grid;place-content:center}
+.checklist input:checked{background:var(--green);border-color:var(--green)}
+.checklist input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.checklist input:checked+span{color:var(--text)}
+.checklist-score{position:sticky;bottom:12px;z-index:5;background:var(--surface);border:1px solid var(--line-strong);border-radius:12px;padding:14px 18px;margin:36px 0;color:var(--muted);font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.checklist-score strong{color:var(--text)}
+.print-only{display:none}
+@media print{
+  @page{size:letter;margin:14mm 16mm}
+  body.checklist-body{background:#fff;color:#111;--text:#111;--muted:#2b2b2b;--teal-light:#1d5f7a;font-size:11pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body.checklist-body .site-header,body.checklist-body .site-footer,body.checklist-body .no-print{display:none!important}
+  body.checklist-body .print-only{display:block}
+  body.checklist-body section{padding:0!important;background:none!important;border:0!important}
+  body.checklist-body .page-hero{text-align:left;padding:0 0 6px!important}
+  body.checklist-body .page-hero::before,body.checklist-body .page-hero::after{display:none!important}
+  body.checklist-body .page-hero h1{font-size:24pt;margin:6px 0 6px;max-width:none}
+  body.checklist-body .page-hero p{margin:0 0 8px;font-size:11.5pt;max-width:none}
+  body.checklist-body .hero-slogan{font-size:14pt}
+  body.checklist-body .eyebrow{color:#1d5f7a}
+  body.checklist-body .wrap,body.checklist-body .article-body{max-width:none;padding:0}
+  body.checklist-body .article-body p{font-size:11pt;margin-bottom:8px}
+  body.checklist-body .article-body h2{font-size:14pt;margin:16px 0 8px;break-after:avoid}
+  body.checklist-body .article-body ul.checklist{gap:6px;margin-bottom:6px}
+  body.checklist-body .checklist label{font-size:11pt;line-height:1.4}
+  body.checklist-body .checklist input{width:15px;height:15px;flex-basis:15px;border-width:1.5px;border-color:#1d5f7a;border-radius:3px}
+  body.checklist-body .checklist li{break-inside:avoid}
+  body.checklist-body a{color:#1d5f7a}
+}
