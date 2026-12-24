@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="../../styles.css?v=20261223b">
 <link rel="icon" type="image/svg+xml" href="../../assets/logos/svg/itsn-icon-teal.svg">
 <link rel="apple-touch-icon" href="../../assets/logos/png/itsn-icon-square-teal-bg.png">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -240,6 +241,21 @@ gtag('config','G-4NRDP2X7Q0');
         <li>Emerging threats</li>
       </ul>
       <p>For healthcare organizations, this level of visibility can mean the difference between containing a threat early and dealing with a full-scale security incident.</p>
+
+      <div class="convert article-cta" id="assessment" style="scroll-margin-top:96px">
+        <h3>Not sure which of these services you need?</h3>
+        <p class="muted">Start with a free, no-obligation assessment. Tell us where you are today and an ITSN expert will reach out to help you work out what to fix first.</p>
+        <form class="form-card" data-form="Article: Cybersecurity services for healthcare" style="margin:18px 0 0;max-width:none">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <div class="field"><label for="cyb-name">Full name</label><input id="cyb-name" type="text" name="name" autocomplete="name" placeholder="Your name" required></div>
+          <div class="field"><label for="cyb-email">Work email</label><input id="cyb-email" type="email" name="email" autocomplete="email" placeholder="you@organization.com" required></div>
+          <div class="field"><label for="cyb-message">What are you trying to secure? (optional)</label><textarea id="cyb-message" name="message" placeholder="e.g. HIPAA risk assessment, 24/7 monitoring, cloud security" style="min-height:84px"></textarea></div>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAGQ41gwK6dD5k2Ru" data-theme="dark" data-size="flexible" data-error-callback="itsnTurnstileError"></div>
+          <button class="btn btn--primary" type="submit">Request My Free Assessment</button>
+          <div class="form-note" role="status" aria-live="polite">Thanks — an ITSN expert will be in touch shortly.</div>
+        </form>
+        <p class="cta-learn">Please don't include patient information. See our <a href="/privacy/">Privacy Policy</a>. Prefer to talk? Call <a href="tel:+17472226157">(747) 222-6157</a>.</p>
+      </div>
 
       <h2>Healthcare Managed IT and Cybersecurity: Better Together</h2>
       <p>One of the biggest mistakes organizations make is treating cybersecurity and IT operations as separate conversations. They are deeply connected.</p>

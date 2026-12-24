@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="../../styles.css?v=20261223b">
 <link rel="icon" type="image/svg+xml" href="../../assets/logos/svg/itsn-icon-teal.svg">
 <link rel="apple-touch-icon" href="../../assets/logos/png/itsn-icon-square-teal-bg.png">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -158,7 +159,7 @@ gtag('config','G-4NRDP2X7Q0');
           <li>Report odd emails, or anything that seems off, to IT right away.</li>
         </ul>
         <p class="muted"><a href="#staff-tips">See all eight staff tips</a></p>
-        <p><strong>Share this with your IT lead:</strong> <a href="/contact/">free network security assessment</a></p>
+        <p><strong>Share this with your IT lead:</strong> <a href="#assessment">free network security assessment</a></p>
       </div>
 
       <h2>The Problem: A Security Incident Is Now a Care-Continuity Incident</h2>
@@ -203,10 +204,19 @@ gtag('config','G-4NRDP2X7Q0');
         <li><strong>Build the map before you build the walls.</strong> Start with a technology asset inventory and a data-flow map: which systems store or process ePHI, and what each one needs to communicate with. On clinical networks, use passive discovery so you don't disrupt devices. Validate what you find with clinical engineering and biomedical teams, because they know which devices are actually in use.</li>
       </ol>
 
-      <div class="convert article-cta">
+      <div class="convert article-cta" id="assessment" style="scroll-margin-top:96px">
         <h3>Free network security assessment</h3>
         <p class="muted">Don't have a current map of your network? A free, no-obligation assessment shows what's connected, where patient data and medical devices are exposed, and which gaps to close first.</p>
-        <a class="btn btn--primary" href="/contact/">Get My Free Assessment</a>
+        <form class="form-card" data-form="Article: Network security best practices" style="margin:18px 0 0;max-width:none">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <div class="field"><label for="net-name">Full name</label><input id="net-name" type="text" name="name" autocomplete="name" placeholder="Your name" required></div>
+          <div class="field"><label for="net-email">Work email</label><input id="net-email" type="email" name="email" autocomplete="email" placeholder="you@organization.com" required></div>
+          <div class="field"><label for="net-message">What worries you most about your network? (optional)</label><textarea id="net-message" name="message" placeholder="e.g. old medical devices, vendor access, no current network map" style="min-height:84px"></textarea></div>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAGQ41gwK6dD5k2Ru" data-theme="dark" data-size="flexible" data-error-callback="itsnTurnstileError"></div>
+          <button class="btn btn--primary" type="submit">Get My Free Assessment</button>
+          <div class="form-note" role="status" aria-live="polite">Thanks — an ITSN expert will be in touch shortly.</div>
+        </form>
+        <p class="cta-learn">Please don't include patient information. See our <a href="/privacy/">Privacy Policy</a>. Prefer to talk? Call <a href="tel:+17472226157">(747) 222-6157</a>.</p>
         <p class="cta-learn"><a href="/security/">Learn more about our healthcare security services →</a></p>
       </div>
 
